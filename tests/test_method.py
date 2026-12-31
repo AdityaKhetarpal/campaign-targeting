@@ -94,6 +94,15 @@ def test_same_reach_means_the_same_number_of_people_saw_the_ad(scored):
         assert row["reached"]["value"] == pytest.approx(want, rel=0.01)
 
 
+def test_the_purchase_model_finds_people_who_buy_because_of_the_ad():
+    train, _ = customers(400_000, seed=31)
+    test, effect = customers(50_000, seed=32)
+    train.conversion[:] = train.visit  # every visit is a purchase, so there is enough to learn from
+    scores = Scorer().fit(train, say=lambda _: None).buyer_scores(test.x)
+    found = {name: effect[ev.positions(score) < 0.15].mean() for name, score in scores.items()}
+    assert found["uplift_buyers"] > 3 * found["likely_buyers"]
+
+
 def test_curves_agree_with_the_single_budget_comparison(scored):
     test, _, scorer, places = scored
     measure = strict(scorer, test)

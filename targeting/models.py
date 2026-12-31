@@ -7,6 +7,12 @@ one_model    One model that is told whether the ad was on.    Score: ad on minus
 two_models   One model for each group.                        Score: difference of the two.
 corrected    Two models, then a third trained on their        (a "doubly robust" learner)
              corrected errors to predict the difference itself.
+
+Two more look at purchases instead of visits. They were added after the first results showed that
+extra visits and extra purchases come from different people, and they were tested once, as they are:
+
+likely_buyers   Who is most likely to buy?
+uplift_buyers   The corrected method, trained on purchases.
 """
 
 import lightgbm as lgb
@@ -19,6 +25,8 @@ LABELS = {
     "one_model": "Uplift, one model",
     "two_models": "Uplift, two models",
     "corrected": "Uplift, corrected",
+    "likely_buyers": "Likely buyers",
+    "uplift_buyers": "Uplift for purchases",
 }
 UPLIFT = ["one_model", "two_models", "corrected"]
 BASE = {
@@ -66,6 +74,10 @@ class Scorer:
         self.ad_off = fit(x[off], y[off], "binary")
         say("corrected model")
         self.corrected = fit(x, self._targets(x, t, y), "regression", min_data_in_leaf=5000)
+        say("likely buyers and uplift for purchases")
+        bought = data.conversion
+        self.buyers = fit(x, bought, "binary")
+        self.buyers_corrected = fit(x, self._targets(x, t, bought), "regression", min_data_in_leaf=5000)
         say("purchases, used only to measure")
         self.buy_on = fit(x[on], data.conversion[on], "binary")
         self.buy_off = fit(x[off], data.conversion[off], "binary")
@@ -93,6 +105,12 @@ class Scorer:
             "one_model": self.one.predict(with_flag(x, 1)) - self.one.predict(with_flag(x, 0)),
             "two_models": self.ad_on.predict(x) - self.ad_off.predict(x),
             "corrected": self.corrected.predict(x),
+        }
+
+    def buyer_scores(self, x: np.ndarray) -> dict[str, np.ndarray]:
+        return {
+            "likely_buyers": self.buyers.predict(x),
+            "uplift_buyers": self.buyers_corrected.predict(x),
         }
 
     def chance_of_ad(self, x: np.ndarray) -> np.ndarray:

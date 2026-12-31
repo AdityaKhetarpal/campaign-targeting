@@ -56,8 +56,8 @@ class Adjusted:
             out[name] = float(place[order[np.searchsorted(used, part * used[-1])]])
         return out
 
-    def compare(self, places: dict, shares: dict) -> dict:
-        """Extra visits and purchases for each method, and each uplift model's gain over `likely`."""
+    def compare(self, places: dict, shares: dict, base: str = "likely") -> dict:
+        """Extra visits and purchases for each method, and each one's gain over `base`."""
         picks = {name: places[name] < shares[name] for name in places}
         gained = {n: {k: e * pick for k, e in self.effects.items()} for n, pick in picks.items()}
         out = {}
@@ -65,11 +65,11 @@ class Adjusted:
             out[name] = {"share": round(shares[name], 5)}
             out[name] |= {kind: total(values) for kind, values in gained[name].items()}
             out[name]["reached"] = total(self.reached * picks[name])
-            if name != "likely":
+            if name != base:
                 for kind, values in gained[name].items():
-                    base = gained["likely"][kind]
-                    out[name][f"more_{kind}"] = total(values - base)
-                    out[name][f"percent_more_{kind}"] = percent_more(values, base)
+                    other = gained[base][kind]
+                    out[name][f"more_{kind}"] = total(values - other)
+                    out[name][f"percent_more_{kind}"] = percent_more(values, other)
         return out
 
     def curves(self, places: dict) -> dict:

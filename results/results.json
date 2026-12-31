@@ -1,0 +1,7533 @@
+{
+ "measured_on": "2026-12-31",
+ "machine_cpus": 4,
+ "data": {
+  "rows": 13979592,
+  "treated_share": 0.85,
+  "visit_rate_with_ad": 4.854,
+  "visit_rate_without_ad": 3.82,
+  "saw_ad_share": 3.604,
+  "distinct_customers": 11859441,
+  "parts": {
+   "train": 6985386,
+   "choose": 2798806,
+   "test": 4195400
+  }
+ },
+ "labels": {
+  "likely": "Likely visitors",
+  "one_model": "Uplift, one model",
+  "two_models": "Uplift, two models",
+  "corrected": "Uplift, corrected"
+ },
+ "winner": "corrected",
+ "choose_average": {
+  "likely": 7184.8,
+  "one_model": 7678.9,
+  "two_models": 7613.6,
+  "corrected": 7774.2
+ },
+ "balance": {
+  "auc": 0.5099,
+  "gap_before": 0.045,
+  "gap_after": 0.0052
+ },
+ "simple": {
+  "10%": {
+   "likely": {
+    "share": 0.1,
+    "visits": {
+     "value": 4943.0,
+     "low": 4534.1,
+     "high": 5371.2
+    },
+    "conversions": {
+     "value": 756.3,
+     "low": 631.3,
+     "high": 875.4
+    },
+    "over_random": {
+     "value": 3952.5,
+     "low": 3585.2,
+     "high": 4336.2
+    }
+   },
+   "one_model": {
+    "share": 0.1,
+    "visits": {
+     "value": 6000.8,
+     "low": 5611.5,
+     "high": 6399.6
+    },
+    "conversions": {
+     "value": 727.4,
+     "low": 612.8,
+     "high": 842.8
+    },
+    "over_random": {
+     "value": 5010.3,
+     "low": 4660.4,
+     "high": 5376.4
+    },
+    "over_likely": {
+     "value": 1057.8,
+     "low": 771.8,
+     "high": 1364.3
+    },
+    "percent_over_likely": {
+     "value": 21.4,
+     "low": 14.9,
+     "high": 28.5
+    }
+   },
+   "two_models": {
+    "share": 0.1,
+    "visits": {
+     "value": 5735.1,
+     "low": 5362.7,
+     "high": 6115.8
+    },
+    "conversions": {
+     "value": 699.8,
+     "low": 589.1,
+     "high": 807.7
+    },
+    "over_random": {
+     "value": 4744.7,
+     "low": 4411.6,
+     "high": 5089.1
+    },
+    "over_likely": {
+     "value": 792.2,
+     "low": 484.9,
+     "high": 1086.8
+    },
+    "percent_over_likely": {
+     "value": 16.0,
+     "low": 9.5,
+     "high": 22.9
+    }
+   },
+   "corrected": {
+    "share": 0.1,
+    "visits": {
+     "value": 6052.5,
+     "low": 5678.7,
+     "high": 6433.7
+    },
+    "conversions": {
+     "value": 738.1,
+     "low": 622.3,
+     "high": 850.5
+    },
+    "over_random": {
+     "value": 5062.0,
+     "low": 4720.8,
+     "high": 5416.5
+    },
+    "over_likely": {
+     "value": 1109.5,
+     "low": 815.1,
+     "high": 1411.5
+    },
+    "percent_over_likely": {
+     "value": 22.4,
+     "low": 15.7,
+     "high": 29.7
+    }
+   },
+   "random": {
+    "share": 0.1,
+    "visits": {
+     "value": 990.4,
+     "low": 940.7,
+     "high": 1044.8
+    }
+   }
+  },
+  "20%": {
+   "likely": {
+    "share": 0.2,
+    "visits": {
+     "value": 7558.6,
+     "low": 7065.5,
+     "high": 8026.0
+    },
+    "conversions": {
+     "value": 942.0,
+     "low": 816.9,
+     "high": 1061.3
+    },
+    "over_random": {
+     "value": 5577.8,
+     "low": 5177.0,
+     "high": 5949.9
+    }
+   },
+   "one_model": {
+    "share": 0.2,
+    "visits": {
+     "value": 7689.9,
+     "low": 7237.3,
+     "high": 8149.5
+    },
+    "conversions": {
+     "value": 908.5,
+     "low": 781.2,
+     "high": 1029.8
+    },
+    "over_random": {
+     "value": 5709.1,
+     "low": 5341.2,
+     "high": 6080.8
+    },
+    "over_likely": {
+     "value": 131.3,
+     "low": -71.6,
+     "high": 342.2
+    },
+    "percent_over_likely": {
+     "value": 1.7,
+     "low": -0.9,
+     "high": 4.5
+    }
+   },
+   "two_models": {
+    "share": 0.2,
+    "visits": {
+     "value": 7673.5,
+     "low": 7222.3,
+     "high": 8109.3
+    },
+    "conversions": {
+     "value": 855.6,
+     "low": 736.2,
+     "high": 967.9
+    },
+    "over_random": {
+     "value": 5692.6,
+     "low": 5328.9,
+     "high": 6053.9
+    },
+    "over_likely": {
+     "value": 114.8,
+     "low": -145.2,
+     "high": 375.3
+    },
+    "percent_over_likely": {
+     "value": 1.5,
+     "low": -1.9,
+     "high": 5.1
+    }
+   },
+   "corrected": {
+    "share": 0.2,
+    "visits": {
+     "value": 7869.5,
+     "low": 7428.9,
+     "high": 8307.7
+    },
+    "conversions": {
+     "value": 876.9,
+     "low": 756.1,
+     "high": 988.9
+    },
+    "over_random": {
+     "value": 5888.6,
+     "low": 5521.0,
+     "high": 6253.9
+    },
+    "over_likely": {
+     "value": 310.8,
+     "low": 69.8,
+     "high": 556.1
+    },
+    "percent_over_likely": {
+     "value": 4.1,
+     "low": 0.9,
+     "high": 7.6
+    }
+   },
+   "random": {
+    "share": 0.2,
+    "visits": {
+     "value": 1980.8,
+     "low": 1876.0,
+     "high": 2085.0
+    }
+   }
+  },
+  "30%": {
+   "likely": {
+    "share": 0.3,
+    "visits": {
+     "value": 8508.7,
+     "low": 7997.7,
+     "high": 8992.8
+    },
+    "conversions": {
+     "value": 988.7,
+     "low": 861.7,
+     "high": 1119.2
+    },
+    "over_random": {
+     "value": 5537.4,
+     "low": 5167.7,
+     "high": 5877.5
+    }
+   },
+   "one_model": {
+    "share": 0.3,
+    "visits": {
+     "value": 8641.2,
+     "low": 8133.1,
+     "high": 9108.1
+    },
+    "conversions": {
+     "value": 967.9,
+     "low": 841.9,
+     "high": 1092.8
+    },
+    "over_random": {
+     "value": 5669.9,
+     "low": 5308.2,
+     "high": 6011.9
+    },
+    "over_likely": {
+     "value": 132.5,
+     "low": -47.4,
+     "high": 301.0
+    },
+    "percent_over_likely": {
+     "value": 1.6,
+     "low": -0.5,
+     "high": 3.6
+    }
+   },
+   "two_models": {
+    "share": 0.3,
+    "visits": {
+     "value": 8653.1,
+     "low": 8197.8,
+     "high": 9093.4
+    },
+    "conversions": {
+     "value": 908.5,
+     "low": 787.1,
+     "high": 1024.8
+    },
+    "over_random": {
+     "value": 5681.8,
+     "low": 5350.8,
+     "high": 5998.3
+    },
+    "over_likely": {
+     "value": 144.4,
+     "low": -112.6,
+     "high": 397.6
+    },
+    "percent_over_likely": {
+     "value": 1.7,
+     "low": -1.3,
+     "high": 4.8
+    }
+   },
+   "corrected": {
+    "share": 0.3,
+    "visits": {
+     "value": 8767.3,
+     "low": 8273.0,
+     "high": 9194.2
+    },
+    "conversions": {
+     "value": 952.1,
+     "low": 826.4,
+     "high": 1075.6
+    },
+    "over_random": {
+     "value": 5796.0,
+     "low": 5439.4,
+     "high": 6113.8
+    },
+    "over_likely": {
+     "value": 258.6,
+     "low": 32.5,
+     "high": 462.5
+    },
+    "percent_over_likely": {
+     "value": 3.0,
+     "low": 0.4,
+     "high": 5.6
+    }
+   },
+   "random": {
+    "share": 0.3,
+    "visits": {
+     "value": 2971.3,
+     "low": 2809.4,
+     "high": 3127.6
+    }
+   }
+  }
+ },
+ "customers": {
+  "10%": {
+   "likely": {
+    "share": 0.1,
+    "visits": {
+     "value": 5025.6,
+     "low": 4637.8,
+     "high": 5413.3
+    },
+    "purchases": {
+     "value": 786.8,
+     "low": 673.0,
+     "high": 900.7
+    },
+    "reached": {
+     "value": 17042.1,
+     "low": 16909.9,
+     "high": 17174.4
+    }
+   },
+   "one_model": {
+    "share": 0.1,
+    "visits": {
+     "value": 5848.2,
+     "low": 5501.0,
+     "high": 6195.3
+    },
+    "purchases": {
+     "value": 786.9,
+     "low": 681.6,
+     "high": 892.2
+    },
+    "reached": {
+     "value": 22248.9,
+     "low": 22098.1,
+     "high": 22399.8
+    },
+    "more_visits": {
+     "value": 822.6,
+     "low": 582.9,
+     "high": 1062.3
+    },
+    "percent_more_visits": {
+     "value": 16.4,
+     "low": 10.9,
+     "high": 21.8
+    },
+    "more_purchases": {
+     "value": 0.1,
+     "low": -54.2,
+     "high": 54.3
+    },
+    "percent_more_purchases": {
+     "value": 0.0,
+     "low": -6.9,
+     "high": 6.9
+    }
+   },
+   "two_models": {
+    "share": 0.1,
+    "visits": {
+     "value": 5575.1,
+     "low": 5231.9,
+     "high": 5918.3
+    },
+    "purchases": {
+     "value": 738.8,
+     "low": 636.2,
+     "high": 841.4
+    },
+    "reached": {
+     "value": 21234.1,
+     "low": 21086.8,
+     "high": 21381.5
+    },
+    "more_visits": {
+     "value": 549.5,
+     "low": 300.9,
+     "high": 798.1
+    },
+    "percent_more_visits": {
+     "value": 10.9,
+     "low": 5.5,
+     "high": 16.3
+    },
+    "more_purchases": {
+     "value": -48.0,
+     "low": -108.0,
+     "high": 11.9
+    },
+    "percent_more_purchases": {
+     "value": -6.1,
+     "low": -13.4,
+     "high": 1.2
+    }
+   },
+   "corrected": {
+    "share": 0.1,
+    "visits": {
+     "value": 5841.2,
+     "low": 5497.1,
+     "high": 6185.3
+    },
+    "purchases": {
+     "value": 806.0,
+     "low": 699.4,
+     "high": 912.5
+    },
+    "reached": {
+     "value": 22117.3,
+     "low": 21966.9,
+     "high": 22267.7
+    },
+    "more_visits": {
+     "value": 815.6,
+     "low": 574.0,
+     "high": 1057.3
+    },
+    "percent_more_visits": {
+     "value": 16.2,
+     "low": 10.7,
+     "high": 21.8
+    },
+    "more_purchases": {
+     "value": 19.1,
+     "low": -32.7,
+     "high": 71.0
+    },
+    "percent_more_purchases": {
+     "value": 2.4,
+     "low": -4.3,
+     "high": 9.2
+    }
+   }
+  },
+  "20%": {
+   "likely": {
+    "share": 0.2,
+    "visits": {
+     "value": 6588.4,
+     "low": 6153.4,
+     "high": 7023.4
+    },
+    "purchases": {
+     "value": 903.2,
+     "low": 783.3,
+     "high": 1023.1
+    },
+    "reached": {
+     "value": 25394.3,
+     "low": 25233.0,
+     "high": 25555.6
+    }
+   },
+   "one_model": {
+    "share": 0.2,
+    "visits": {
+     "value": 6712.9,
+     "low": 6301.1,
+     "high": 7124.8
+    },
+    "purchases": {
+     "value": 879.1,
+     "low": 762.6,
+     "high": 995.6
+    },
+    "reached": {
+     "value": 28372.8,
+     "low": 28202.5,
+     "high": 28543.2
+    },
+    "more_visits": {
+     "value": 124.5,
+     "low": -38.2,
+     "high": 287.3
+    },
+    "percent_more_visits": {
+     "value": 1.9,
+     "low": -0.6,
+     "high": 4.4
+    },
+    "more_purchases": {
+     "value": -24.1,
+     "low": -57.3,
+     "high": 9.0
+    },
+    "percent_more_purchases": {
+     "value": -2.7,
+     "low": -6.3,
+     "high": 0.9
+    }
+   },
+   "two_models": {
+    "share": 0.2,
+    "visits": {
+     "value": 6418.8,
+     "low": 6027.4,
+     "high": 6810.1
+    },
+    "purchases": {
+     "value": 818.6,
+     "low": 707.5,
+     "high": 929.6
+    },
+    "reached": {
+     "value": 27523.1,
+     "low": 27355.3,
+     "high": 27690.9
+    },
+    "more_visits": {
+     "value": -169.7,
+     "low": -383.5,
+     "high": 44.2
+    },
+    "percent_more_visits": {
+     "value": -2.6,
+     "low": -5.7,
+     "high": 0.6
+    },
+    "more_purchases": {
+     "value": -84.7,
+     "low": -134.3,
+     "high": -35.0
+    },
+    "percent_more_purchases": {
+     "value": -9.4,
+     "low": -14.5,
+     "high": -4.2
+    }
+   },
+   "corrected": {
+    "share": 0.2,
+    "visits": {
+     "value": 6669.5,
+     "low": 6273.5,
+     "high": 7065.5
+    },
+    "purchases": {
+     "value": 853.1,
+     "low": 737.7,
+     "high": 968.4
+    },
+    "reached": {
+     "value": 28683.1,
+     "low": 28511.8,
+     "high": 28854.4
+    },
+    "more_visits": {
+     "value": 81.1,
+     "low": -116.9,
+     "high": 279.0
+    },
+    "percent_more_visits": {
+     "value": 1.2,
+     "low": -1.8,
+     "high": 4.3
+    },
+    "more_purchases": {
+     "value": -50.1,
+     "low": -89.4,
+     "high": -10.9
+    },
+    "percent_more_purchases": {
+     "value": -5.6,
+     "low": -9.8,
+     "high": -1.4
+    }
+   }
+  },
+  "30%": {
+   "likely": {
+    "share": 0.3,
+    "visits": {
+     "value": 6912.3,
+     "low": 6464.4,
+     "high": 7360.3
+    },
+    "purchases": {
+     "value": 913.2,
+     "low": 791.4,
+     "high": 1034.9
+    },
+    "reached": {
+     "value": 28898.2,
+     "low": 28726.2,
+     "high": 29070.2
+    }
+   },
+   "one_model": {
+    "share": 0.3,
+    "visits": {
+     "value": 6969.1,
+     "low": 6536.6,
+     "high": 7401.5
+    },
+    "purchases": {
+     "value": 893.1,
+     "low": 773.2,
+     "high": 1012.9
+    },
+    "reached": {
+     "value": 31535.3,
+     "low": 31355.7,
+     "high": 31714.8
+    },
+    "more_visits": {
+     "value": 56.7,
+     "low": -76.4,
+     "high": 189.8
+    },
+    "percent_more_visits": {
+     "value": 0.8,
+     "low": -1.1,
+     "high": 2.8
+    },
+    "more_purchases": {
+     "value": -20.1,
+     "low": -46.2,
+     "high": 6.0
+    },
+    "percent_more_purchases": {
+     "value": -2.2,
+     "low": -5.0,
+     "high": 0.6
+    }
+   },
+   "two_models": {
+    "share": 0.3,
+    "visits": {
+     "value": 6641.5,
+     "low": 6237.1,
+     "high": 7045.9
+    },
+    "purchases": {
+     "value": 823.4,
+     "low": 710.4,
+     "high": 936.4
+    },
+    "reached": {
+     "value": 30296.7,
+     "low": 30120.7,
+     "high": 30472.7
+    },
+    "more_visits": {
+     "value": -270.9,
+     "low": -478.5,
+     "high": -63.2
+    },
+    "percent_more_visits": {
+     "value": -3.9,
+     "low": -6.8,
+     "high": -1.0
+    },
+    "more_purchases": {
+     "value": -89.8,
+     "low": -138.7,
+     "high": -40.8
+    },
+    "percent_more_purchases": {
+     "value": -9.8,
+     "low": -14.9,
+     "high": -4.8
+    }
+   },
+   "corrected": {
+    "share": 0.3,
+    "visits": {
+     "value": 6820.3,
+     "low": 6401.9,
+     "high": 7238.7
+    },
+    "purchases": {
+     "value": 874.4,
+     "low": 756.8,
+     "high": 992.0
+    },
+    "reached": {
+     "value": 30047.9,
+     "low": 29872.6,
+     "high": 30223.3
+    },
+    "more_visits": {
+     "value": -92.0,
+     "low": -265.1,
+     "high": 81.1
+    },
+    "percent_more_visits": {
+     "value": -1.3,
+     "low": -3.8,
+     "high": 1.1
+    },
+    "more_purchases": {
+     "value": -38.8,
+     "low": -74.9,
+     "high": -2.7
+    },
+    "percent_more_purchases": {
+     "value": -4.2,
+     "low": -8.1,
+     "high": -0.4
+    }
+   }
+  }
+ },
+ "reach": {
+  "10%": {
+   "likely": {
+    "share": 0.0123,
+    "visits": {
+     "value": 841.3,
+     "low": 688.8,
+     "high": 993.8
+    },
+    "purchases": {
+     "value": 336.4,
+     "low": 262.7,
+     "high": 410.1
+    },
+    "reached": {
+     "value": 3535.8,
+     "low": 3475.4,
+     "high": 3596.2
+    }
+   },
+   "one_model": {
+    "share": 0.0063,
+    "visits": {
+     "value": 1217.2,
+     "low": 1097.5,
+     "high": 1337.0
+    },
+    "purchases": {
+     "value": 106.4,
+     "low": 71.7,
+     "high": 141.1
+    },
+    "reached": {
+     "value": 3535.7,
+     "low": 3476.1,
+     "high": 3595.3
+    },
+    "more_visits": {
+     "value": 375.9,
+     "low": 205.4,
+     "high": 546.5
+    },
+    "percent_more_visits": {
+     "value": 44.7,
+     "low": 17.9,
+     "high": 71.5
+    },
+    "more_purchases": {
+     "value": -230.0,
+     "low": -307.0,
+     "high": -153.1
+    },
+    "percent_more_purchases": {
+     "value": -68.4,
+     "low": -80.0,
+     "high": -56.8
+    }
+   },
+   "two_models": {
+    "share": 0.00642,
+    "visits": {
+     "value": 1180.7,
+     "low": 1060.6,
+     "high": 1300.8
+    },
+    "purchases": {
+     "value": 142.4,
+     "low": 107.6,
+     "high": 177.3
+    },
+    "reached": {
+     "value": 3535.8,
+     "low": 3476.2,
+     "high": 3595.5
+    },
+    "more_visits": {
+     "value": 339.4,
+     "low": 171.1,
+     "high": 507.7
+    },
+    "percent_more_visits": {
+     "value": 40.3,
+     "low": 14.5,
+     "high": 66.1
+    },
+    "more_purchases": {
+     "value": -193.9,
+     "low": -269.9,
+     "high": -118.0
+    },
+    "percent_more_purchases": {
+     "value": -57.7,
+     "low": -70.3,
+     "high": -45.0
+    }
+   },
+   "corrected": {
+    "share": 0.0063,
+    "visits": {
+     "value": 1252.6,
+     "low": 1131.8,
+     "high": 1373.5
+    },
+    "purchases": {
+     "value": 123.7,
+     "low": 92.6,
+     "high": 154.7
+    },
+    "reached": {
+     "value": 3535.9,
+     "low": 3476.4,
+     "high": 3595.4
+    },
+    "more_visits": {
+     "value": 411.4,
+     "low": 244.2,
+     "high": 578.5
+    },
+    "percent_more_visits": {
+     "value": 48.9,
+     "low": 22.0,
+     "high": 75.8
+    },
+    "more_purchases": {
+     "value": -212.7,
+     "low": -289.0,
+     "high": -136.5
+    },
+    "percent_more_purchases": {
+     "value": -63.2,
+     "low": -74.7,
+     "high": -51.8
+    }
+   }
+  },
+  "20%": {
+   "likely": {
+    "share": 0.02993,
+    "visits": {
+     "value": 2065.8,
+     "low": 1824.1,
+     "high": 2307.5
+    },
+    "purchases": {
+     "value": 532.1,
+     "low": 440.2,
+     "high": 624.0
+    },
+    "reached": {
+     "value": 7071.9,
+     "low": 6986.6,
+     "high": 7157.2
+    }
+   },
+   "one_model": {
+    "share": 0.0146,
+    "visits": {
+     "value": 2329.3,
+     "low": 2158.5,
+     "high": 2500.1
+    },
+    "purchases": {
+     "value": 290.8,
+     "low": 240.5,
+     "high": 341.1
+    },
+    "reached": {
+     "value": 7071.6,
+     "low": 6987.0,
+     "high": 7156.3
+    },
+    "more_visits": {
+     "value": 263.5,
+     "low": 33.5,
+     "high": 493.6
+    },
+    "percent_more_visits": {
+     "value": 12.8,
+     "low": 0.5,
+     "high": 25.0
+    },
+    "more_purchases": {
+     "value": -241.3,
+     "low": -327.2,
+     "high": -155.4
+    },
+    "percent_more_purchases": {
+     "value": -45.3,
+     "low": -55.8,
+     "high": -34.9
+    }
+   },
+   "two_models": {
+    "share": 0.01536,
+    "visits": {
+     "value": 2258.8,
+     "low": 2085.5,
+     "high": 2432.0
+    },
+    "purchases": {
+     "value": 281.1,
+     "low": 226.7,
+     "high": 335.6
+    },
+    "reached": {
+     "value": 7071.8,
+     "low": 6987.1,
+     "high": 7156.5
+    },
+    "more_visits": {
+     "value": 193.0,
+     "low": -38.6,
+     "high": 424.6
+    },
+    "percent_more_visits": {
+     "value": 9.3,
+     "low": -2.7,
+     "high": 21.4
+    },
+    "more_purchases": {
+     "value": -251.0,
+     "low": -335.9,
+     "high": -166.1
+    },
+    "percent_more_purchases": {
+     "value": -47.2,
+     "low": -57.6,
+     "high": -36.7
+    }
+   },
+   "corrected": {
+    "share": 0.01433,
+    "visits": {
+     "value": 2312.9,
+     "low": 2143.4,
+     "high": 2482.5
+    },
+    "purchases": {
+     "value": 301.7,
+     "low": 251.7,
+     "high": 351.7
+    },
+    "reached": {
+     "value": 7071.8,
+     "low": 6987.3,
+     "high": 7156.4
+    },
+    "more_visits": {
+     "value": 247.1,
+     "low": 19.6,
+     "high": 474.7
+    },
+    "percent_more_visits": {
+     "value": 12.0,
+     "low": -0.1,
+     "high": 24.1
+    },
+    "more_purchases": {
+     "value": -230.4,
+     "low": -315.5,
+     "high": -145.3
+    },
+    "percent_more_purchases": {
+     "value": -43.3,
+     "low": -53.8,
+     "high": -32.8
+    }
+   }
+  },
+  "30%": {
+   "likely": {
+    "share": 0.05153,
+    "visits": {
+     "value": 3196.5,
+     "low": 2887.4,
+     "high": 3505.6
+    },
+    "purchases": {
+     "value": 669.0,
+     "low": 566.7,
+     "high": 771.3
+    },
+    "reached": {
+     "value": 10607.6,
+     "low": 10503.2,
+     "high": 10712.0
+    }
+   },
+   "one_model": {
+    "share": 0.02545,
+    "visits": {
+     "value": 3348.4,
+     "low": 3134.4,
+     "high": 3562.3
+    },
+    "purchases": {
+     "value": 431.8,
+     "low": 364.9,
+     "high": 498.7
+    },
+    "reached": {
+     "value": 10607.6,
+     "low": 10503.7,
+     "high": 10711.6
+    },
+    "more_visits": {
+     "value": 151.8,
+     "low": -111.3,
+     "high": 415.0
+    },
+    "percent_more_visits": {
+     "value": 4.8,
+     "low": -3.8,
+     "high": 13.3
+    },
+    "more_purchases": {
+     "value": -237.2,
+     "low": -321.8,
+     "high": -152.5
+    },
+    "percent_more_purchases": {
+     "value": -35.5,
+     "low": -44.7,
+     "high": -26.2
+    }
+   },
+   "two_models": {
+    "share": 0.02748,
+    "visits": {
+     "value": 3186.3,
+     "low": 2968.0,
+     "high": 3404.6
+    },
+    "purchases": {
+     "value": 423.5,
+     "low": 352.9,
+     "high": 494.0
+    },
+    "reached": {
+     "value": 10607.6,
+     "low": 10503.6,
+     "high": 10711.5
+    },
+    "more_visits": {
+     "value": -10.2,
+     "low": -274.8,
+     "high": 254.4
+    },
+    "percent_more_visits": {
+     "value": -0.3,
+     "low": -8.6,
+     "high": 7.9
+    },
+    "more_purchases": {
+     "value": -245.6,
+     "low": -328.8,
+     "high": -162.3
+    },
+    "percent_more_purchases": {
+     "value": -36.7,
+     "low": -45.9,
+     "high": -27.5
+    }
+   },
+   "corrected": {
+    "share": 0.02425,
+    "visits": {
+     "value": 3246.5,
+     "low": 3038.8,
+     "high": 3454.2
+    },
+    "purchases": {
+     "value": 461.6,
+     "low": 392.2,
+     "high": 530.9
+    },
+    "reached": {
+     "value": 10607.6,
+     "low": 10503.7,
+     "high": 10711.4
+    },
+    "more_visits": {
+     "value": 50.0,
+     "low": -215.5,
+     "high": 315.4
+    },
+    "percent_more_visits": {
+     "value": 1.6,
+     "low": -6.9,
+     "high": 10.0
+    },
+    "more_purchases": {
+     "value": -207.5,
+     "low": -288.8,
+     "high": -126.1
+    },
+    "percent_more_purchases": {
+     "value": -31.0,
+     "low": -40.2,
+     "high": -21.8
+    }
+   }
+  }
+ },
+ "groups": {
+  "likely": [
+   {
+    "with_ad": 37.385,
+    "without_ad": 32.36,
+    "lift": 5.026,
+    "low": 4.638,
+    "high": 5.413
+   },
+   {
+    "with_ad": 6.986,
+    "without_ad": 5.423,
+    "lift": 1.563,
+    "low": 1.366,
+    "high": 1.76
+   },
+   {
+    "with_ad": 1.911,
+    "without_ad": 1.587,
+    "lift": 0.324,
+    "low": 0.217,
+    "high": 0.431
+   },
+   {
+    "with_ad": 0.776,
+    "without_ad": 0.661,
+    "lift": 0.116,
+    "low": 0.046,
+    "high": 0.185
+   },
+   {
+    "with_ad": 0.436,
+    "without_ad": 0.395,
+    "lift": 0.041,
+    "low": -0.012,
+    "high": 0.094
+   },
+   {
+    "with_ad": 0.229,
+    "without_ad": 0.144,
+    "lift": 0.085,
+    "low": 0.051,
+    "high": 0.118
+   },
+   {
+    "with_ad": 0.108,
+    "without_ad": 0.065,
+    "lift": 0.043,
+    "low": 0.02,
+    "high": 0.065
+   },
+   {
+    "with_ad": 0.076,
+    "without_ad": 0.066,
+    "lift": 0.009,
+    "low": -0.012,
+    "high": 0.031
+   },
+   {
+    "with_ad": 0.057,
+    "without_ad": 0.04,
+    "lift": 0.017,
+    "low": -0.0,
+    "high": 0.034
+   },
+   {
+    "with_ad": 0.05,
+    "without_ad": 0.035,
+    "lift": 0.015,
+    "low": -0.001,
+    "high": 0.031
+   }
+  ],
+  "corrected": [
+   {
+    "with_ad": 29.296,
+    "without_ad": 23.455,
+    "lift": 5.841,
+    "low": 5.498,
+    "high": 6.185
+   },
+   {
+    "with_ad": 7.88,
+    "without_ad": 7.052,
+    "lift": 0.828,
+    "low": 0.632,
+    "high": 1.024
+   },
+   {
+    "with_ad": 3.047,
+    "without_ad": 2.896,
+    "lift": 0.151,
+    "low": 0.016,
+    "high": 0.286
+   },
+   {
+    "with_ad": 1.525,
+    "without_ad": 1.405,
+    "lift": 0.12,
+    "low": 0.027,
+    "high": 0.213
+   },
+   {
+    "with_ad": 0.514,
+    "without_ad": 0.414,
+    "lift": 0.1,
+    "low": 0.047,
+    "high": 0.154
+   },
+   {
+    "with_ad": 0.434,
+    "without_ad": 0.37,
+    "lift": 0.064,
+    "low": 0.013,
+    "high": 0.115
+   },
+   {
+    "with_ad": 0.096,
+    "without_ad": 0.056,
+    "lift": 0.04,
+    "low": 0.019,
+    "high": 0.061
+   },
+   {
+    "with_ad": 0.086,
+    "without_ad": 0.055,
+    "lift": 0.031,
+    "low": 0.01,
+    "high": 0.052
+   },
+   {
+    "with_ad": 0.083,
+    "without_ad": 0.056,
+    "lift": 0.027,
+    "low": 0.007,
+    "high": 0.048
+   },
+   {
+    "with_ad": 5.053,
+    "without_ad": 5.018,
+    "lift": 0.035,
+    "low": -0.108,
+    "high": 0.179
+   }
+  ]
+ },
+ "curves": {
+  "customers": [
+   {
+    "percent": 1,
+    "likely": {
+     "share": 0.01,
+     "reached": 2994,
+     "visits": {
+      "value": 728.4,
+      "low": 592.1,
+      "high": 864.8
+     },
+     "purchases": {
+      "value": 307.1,
+      "low": 237.5,
+      "high": 376.7
+     }
+    },
+    "corrected": {
+     "share": 0.01,
+     "reached": 5220,
+     "visits": {
+      "value": 1800.6,
+      "low": 1653.3,
+      "high": 1947.8
+     },
+     "purchases": {
+      "value": 195.4,
+      "low": 154.3,
+      "high": 236.4
+     }
+    }
+   },
+   {
+    "percent": 2,
+    "likely": {
+     "share": 0.02,
+     "reached": 5189,
+     "visits": {
+      "value": 1337.2,
+      "low": 1140.7,
+      "high": 1533.8
+     },
+     "purchases": {
+      "value": 419.8,
+      "low": 336.2,
+      "high": 503.4
+     }
+    },
+    "corrected": {
+     "share": 0.02,
+     "reached": 9243,
+     "visits": {
+      "value": 2848.4,
+      "low": 2655.7,
+      "high": 3041.1
+     },
+     "purchases": {
+      "value": 394.5,
+      "low": 332.1,
+      "high": 456.9
+     }
+    }
+   },
+   {
+    "percent": 3,
+    "likely": {
+     "share": 0.03,
+     "reached": 7085,
+     "visits": {
+      "value": 2064.1,
+      "low": 1822.1,
+      "high": 2306.1
+     },
+     "purchases": {
+      "value": 535.1,
+      "low": 443.1,
+      "high": 627.0
+     }
+    },
+    "corrected": {
+     "share": 0.03,
+     "reached": 12131,
+     "visits": {
+      "value": 3653.0,
+      "low": 3427.7,
+      "high": 3878.4
+     },
+     "purchases": {
+      "value": 523.8,
+      "low": 447.8,
+      "high": 599.8
+     }
+    }
+   },
+   {
+    "percent": 4,
+    "likely": {
+     "share": 0.04,
+     "reached": 8807,
+     "visits": {
+      "value": 2562.6,
+      "low": 2285.0,
+      "high": 2840.3
+     },
+     "purchases": {
+      "value": 597.9,
+      "low": 500.2,
+      "high": 695.7
+     }
+    },
+    "corrected": {
+     "share": 0.04,
+     "reached": 14291,
+     "visits": {
+      "value": 4285.1,
+      "low": 4032.8,
+      "high": 4537.4
+     },
+     "purchases": {
+      "value": 619.1,
+      "low": 534.6,
+      "high": 703.5
+     }
+    }
+   },
+   {
+    "percent": 5,
+    "likely": {
+     "share": 0.05,
+     "reached": 10383,
+     "visits": {
+      "value": 3153.7,
+      "low": 2848.6,
+      "high": 3458.8
+     },
+     "purchases": {
+      "value": 662.1,
+      "low": 560.2,
+      "high": 763.9
+     }
+    },
+    "corrected": {
+     "share": 0.05,
+     "reached": 16130,
+     "visits": {
+      "value": 4646.3,
+      "low": 4371.8,
+      "high": 4920.8
+     },
+     "purchases": {
+      "value": 674.6,
+      "low": 583.8,
+      "high": 765.5
+     }
+    }
+   },
+   {
+    "percent": 6,
+    "likely": {
+     "share": 0.06,
+     "reached": 11835,
+     "visits": {
+      "value": 3565.7,
+      "low": 3236.8,
+      "high": 3894.5
+     },
+     "purchases": {
+      "value": 720.8,
+      "low": 616.2,
+      "high": 825.4
+     }
+    },
+    "corrected": {
+     "share": 0.06,
+     "reached": 17686,
+     "visits": {
+      "value": 4939.9,
+      "low": 4646.9,
+      "high": 5232.9
+     },
+     "purchases": {
+      "value": 714.4,
+      "low": 618.5,
+      "high": 810.4
+     }
+    }
+   },
+   {
+    "percent": 7,
+    "likely": {
+     "share": 0.07,
+     "reached": 13204,
+     "visits": {
+      "value": 3984.8,
+      "low": 3636.4,
+      "high": 4333.2
+     },
+     "purchases": {
+      "value": 737.7,
+      "low": 630.0,
+      "high": 845.3
+     }
+    },
+    "corrected": {
+     "share": 0.07,
+     "reached": 19076,
+     "visits": {
+      "value": 5217.1,
+      "low": 4908.7,
+      "high": 5525.4
+     },
+     "purchases": {
+      "value": 736.1,
+      "low": 636.3,
+      "high": 835.9
+     }
+    }
+   },
+   {
+    "percent": 8,
+    "likely": {
+     "share": 0.08,
+     "reached": 14548,
+     "visits": {
+      "value": 4296.2,
+      "low": 3931.5,
+      "high": 4660.9
+     },
+     "purchases": {
+      "value": 747.3,
+      "low": 636.9,
+      "high": 857.7
+     }
+    },
+    "corrected": {
+     "share": 0.08,
+     "reached": 20228,
+     "visits": {
+      "value": 5400.0,
+      "low": 5077.9,
+      "high": 5722.0
+     },
+     "purchases": {
+      "value": 740.1,
+      "low": 637.3,
+      "high": 842.9
+     }
+    }
+   },
+   {
+    "percent": 9,
+    "likely": {
+     "share": 0.09,
+     "reached": 15836,
+     "visits": {
+      "value": 4701.5,
+      "low": 4324.3,
+      "high": 5078.7
+     },
+     "purchases": {
+      "value": 764.3,
+      "low": 651.9,
+      "high": 876.7
+     }
+    },
+    "corrected": {
+     "share": 0.09,
+     "reached": 21218,
+     "visits": {
+      "value": 5614.5,
+      "low": 5280.8,
+      "high": 5948.2
+     },
+     "purchases": {
+      "value": 761.8,
+      "low": 656.8,
+      "high": 866.9
+     }
+    }
+   },
+   {
+    "percent": 10,
+    "likely": {
+     "share": 0.1,
+     "reached": 17042,
+     "visits": {
+      "value": 5025.6,
+      "low": 4637.8,
+      "high": 5413.3
+     },
+     "purchases": {
+      "value": 786.8,
+      "low": 673.0,
+      "high": 900.7
+     }
+    },
+    "corrected": {
+     "share": 0.1,
+     "reached": 22117,
+     "visits": {
+      "value": 5841.2,
+      "low": 5497.1,
+      "high": 6185.3
+     },
+     "purchases": {
+      "value": 806.0,
+      "low": 699.4,
+      "high": 912.5
+     }
+    }
+   },
+   {
+    "percent": 11,
+    "likely": {
+     "share": 0.11,
+     "reached": 18153,
+     "visits": {
+      "value": 5296.6,
+      "low": 4900.0,
+      "high": 5693.2
+     },
+     "purchases": {
+      "value": 811.1,
+      "low": 696.2,
+      "high": 926.0
+     }
+    },
+    "corrected": {
+     "share": 0.11,
+     "reached": 22904,
+     "visits": {
+      "value": 6009.3,
+      "low": 5655.6,
+      "high": 6363.0
+     },
+     "purchases": {
+      "value": 832.5,
+      "low": 724.6,
+      "high": 940.4
+     }
+    }
+   },
+   {
+    "percent": 12,
+    "likely": {
+     "share": 0.12,
+     "reached": 19196,
+     "visits": {
+      "value": 5493.8,
+      "low": 5089.4,
+      "high": 5898.2
+     },
+     "purchases": {
+      "value": 824.6,
+      "low": 708.7,
+      "high": 940.5
+     }
+    },
+    "corrected": {
+     "share": 0.12,
+     "reached": 23745,
+     "visits": {
+      "value": 6133.1,
+      "low": 5771.5,
+      "high": 6494.6
+     },
+     "purchases": {
+      "value": 841.9,
+      "low": 732.5,
+      "high": 951.3
+     }
+    }
+   },
+   {
+    "percent": 13,
+    "likely": {
+     "share": 0.13,
+     "reached": 20170,
+     "visits": {
+      "value": 5714.2,
+      "low": 5303.6,
+      "high": 6124.9
+     },
+     "purchases": {
+      "value": 839.6,
+      "low": 722.9,
+      "high": 956.2
+     }
+    },
+    "corrected": {
+     "share": 0.13,
+     "reached": 24731,
+     "visits": {
+      "value": 6206.0,
+      "low": 5838.3,
+      "high": 6573.6
+     },
+     "purchases": {
+      "value": 837.8,
+      "low": 727.1,
+      "high": 948.6
+     }
+    }
+   },
+   {
+    "percent": 14,
+    "likely": {
+     "share": 0.14,
+     "reached": 21099,
+     "visits": {
+      "value": 5872.5,
+      "low": 5456.4,
+      "high": 6288.5
+     },
+     "purchases": {
+      "value": 845.1,
+      "low": 727.5,
+      "high": 962.7
+     }
+    },
+    "corrected": {
+     "share": 0.14,
+     "reached": 25242,
+     "visits": {
+      "value": 6290.0,
+      "low": 5915.9,
+      "high": 6664.1
+     },
+     "purchases": {
+      "value": 851.4,
+      "low": 739.7,
+      "high": 963.1
+     }
+    }
+   },
+   {
+    "percent": 15,
+    "likely": {
+     "share": 0.15,
+     "reached": 21989,
+     "visits": {
+      "value": 6036.7,
+      "low": 5616.1,
+      "high": 6457.2
+     },
+     "purchases": {
+      "value": 864.3,
+      "low": 746.1,
+      "high": 982.4
+     }
+    },
+    "corrected": {
+     "share": 0.15,
+     "reached": 25833,
+     "visits": {
+      "value": 6385.7,
+      "low": 6006.1,
+      "high": 6765.3
+     },
+     "purchases": {
+      "value": 868.1,
+      "low": 755.7,
+      "high": 980.6
+     }
+    }
+   },
+   {
+    "percent": 16,
+    "likely": {
+     "share": 0.16,
+     "reached": 22806,
+     "visits": {
+      "value": 6147.7,
+      "low": 5723.0,
+      "high": 6572.3
+     },
+     "purchases": {
+      "value": 880.2,
+      "low": 761.7,
+      "high": 998.6
+     }
+    },
+    "corrected": {
+     "share": 0.16,
+     "reached": 26321,
+     "visits": {
+      "value": 6477.7,
+      "low": 6093.3,
+      "high": 6862.1
+     },
+     "purchases": {
+      "value": 870.8,
+      "low": 757.6,
+      "high": 983.9
+     }
+    }
+   },
+   {
+    "percent": 17,
+    "likely": {
+     "share": 0.17,
+     "reached": 23543,
+     "visits": {
+      "value": 6254.7,
+      "low": 5826.7,
+      "high": 6682.7
+     },
+     "purchases": {
+      "value": 891.4,
+      "low": 772.5,
+      "high": 1010.3
+     }
+    },
+    "corrected": {
+     "share": 0.17,
+     "reached": 26919,
+     "visits": {
+      "value": 6514.2,
+      "low": 6125.2,
+      "high": 6903.2
+     },
+     "purchases": {
+      "value": 864.8,
+      "low": 750.8,
+      "high": 978.7
+     }
+    }
+   },
+   {
+    "percent": 18,
+    "likely": {
+     "share": 0.18,
+     "reached": 24230,
+     "visits": {
+      "value": 6400.3,
+      "low": 5969.8,
+      "high": 6830.7
+     },
+     "purchases": {
+      "value": 899.2,
+      "low": 780.1,
+      "high": 1018.3
+     }
+    },
+    "corrected": {
+     "share": 0.18,
+     "reached": 27959,
+     "visits": {
+      "value": 6580.0,
+      "low": 6188.8,
+      "high": 6971.2
+     },
+     "purchases": {
+      "value": 859.9,
+      "low": 745.5,
+      "high": 974.3
+     }
+    }
+   },
+   {
+    "percent": 19,
+    "likely": {
+     "share": 0.19,
+     "reached": 24856,
+     "visits": {
+      "value": 6514.5,
+      "low": 6081.7,
+      "high": 6947.4
+     },
+     "purchases": {
+      "value": 909.4,
+      "low": 790.1,
+      "high": 1028.8
+     }
+    },
+    "corrected": {
+     "share": 0.19,
+     "reached": 28387,
+     "visits": {
+      "value": 6635.7,
+      "low": 6242.2,
+      "high": 7029.1
+     },
+     "purchases": {
+      "value": 852.3,
+      "low": 737.4,
+      "high": 967.3
+     }
+    }
+   },
+   {
+    "percent": 20,
+    "likely": {
+     "share": 0.2,
+     "reached": 25394,
+     "visits": {
+      "value": 6588.4,
+      "low": 6153.4,
+      "high": 7023.4
+     },
+     "purchases": {
+      "value": 903.2,
+      "low": 783.3,
+      "high": 1023.1
+     }
+    },
+    "corrected": {
+     "share": 0.2,
+     "reached": 28683,
+     "visits": {
+      "value": 6669.5,
+      "low": 6273.5,
+      "high": 7065.5
+     },
+     "purchases": {
+      "value": 853.1,
+      "low": 737.7,
+      "high": 968.4
+     }
+    }
+   },
+   {
+    "percent": 21,
+    "likely": {
+     "share": 0.21,
+     "reached": 25859,
+     "visits": {
+      "value": 6654.7,
+      "low": 6217.7,
+      "high": 7091.6
+     },
+     "purchases": {
+      "value": 908.4,
+      "low": 788.3,
+      "high": 1028.5
+     }
+    },
+    "corrected": {
+     "share": 0.21,
+     "reached": 28898,
+     "visits": {
+      "value": 6669.4,
+      "low": 6269.6,
+      "high": 7069.3
+     },
+     "purchases": {
+      "value": 856.7,
+      "low": 741.1,
+      "high": 972.4
+     }
+    }
+   },
+   {
+    "percent": 22,
+    "likely": {
+     "share": 0.22,
+     "reached": 26270,
+     "visits": {
+      "value": 6696.6,
+      "low": 6257.9,
+      "high": 7135.2
+     },
+     "purchases": {
+      "value": 909.1,
+      "low": 788.8,
+      "high": 1029.5
+     }
+    },
+    "corrected": {
+     "share": 0.22,
+     "reached": 29071,
+     "visits": {
+      "value": 6687.5,
+      "low": 6283.8,
+      "high": 7091.3
+     },
+     "purchases": {
+      "value": 857.0,
+      "low": 740.9,
+      "high": 973.0
+     }
+    }
+   },
+   {
+    "percent": 23,
+    "likely": {
+     "share": 0.23,
+     "reached": 26644,
+     "visits": {
+      "value": 6704.5,
+      "low": 6264.1,
+      "high": 7144.9
+     },
+     "purchases": {
+      "value": 907.5,
+      "low": 786.9,
+      "high": 1028.2
+     }
+    },
+    "corrected": {
+     "share": 0.23,
+     "reached": 29266,
+     "visits": {
+      "value": 6743.5,
+      "low": 6337.5,
+      "high": 7149.5
+     },
+     "purchases": {
+      "value": 862.3,
+      "low": 746.1,
+      "high": 978.5
+     }
+    }
+   },
+   {
+    "percent": 24,
+    "likely": {
+     "share": 0.24,
+     "reached": 26984,
+     "visits": {
+      "value": 6746.3,
+      "low": 6304.6,
+      "high": 7187.9
+     },
+     "purchases": {
+      "value": 912.5,
+      "low": 791.8,
+      "high": 1033.3
+     }
+    },
+    "corrected": {
+     "share": 0.24,
+     "reached": 29433,
+     "visits": {
+      "value": 6788.5,
+      "low": 6380.0,
+      "high": 7196.9
+     },
+     "purchases": {
+      "value": 868.0,
+      "low": 751.6,
+      "high": 984.5
+     }
+    }
+   },
+   {
+    "percent": 25,
+    "likely": {
+     "share": 0.25,
+     "reached": 27336,
+     "visits": {
+      "value": 6786.0,
+      "low": 6343.1,
+      "high": 7228.9
+     },
+     "purchases": {
+      "value": 918.8,
+      "low": 798.0,
+      "high": 1039.6
+     }
+    },
+    "corrected": {
+     "share": 0.25,
+     "reached": 29592,
+     "visits": {
+      "value": 6789.9,
+      "low": 6378.8,
+      "high": 7201.1
+     },
+     "purchases": {
+      "value": 871.1,
+      "low": 754.5,
+      "high": 987.8
+     }
+    }
+   },
+   {
+    "percent": 26,
+    "likely": {
+     "share": 0.26,
+     "reached": 27658,
+     "visits": {
+      "value": 6829.2,
+      "low": 6385.1,
+      "high": 7273.2
+     },
+     "purchases": {
+      "value": 923.0,
+      "low": 802.2,
+      "high": 1043.9
+     }
+    },
+    "corrected": {
+     "share": 0.26,
+     "reached": 29741,
+     "visits": {
+      "value": 6798.1,
+      "low": 6384.7,
+      "high": 7211.5
+     },
+     "purchases": {
+      "value": 873.9,
+      "low": 757.0,
+      "high": 990.7
+     }
+    }
+   },
+   {
+    "percent": 27,
+    "likely": {
+     "share": 0.27,
+     "reached": 28027,
+     "visits": {
+      "value": 6877.5,
+      "low": 6432.6,
+      "high": 7322.5
+     },
+     "purchases": {
+      "value": 920.9,
+      "low": 799.8,
+      "high": 1042.1
+     }
+    },
+    "corrected": {
+     "share": 0.27,
+     "reached": 29807,
+     "visits": {
+      "value": 6816.7,
+      "low": 6401.9,
+      "high": 7231.5
+     },
+     "purchases": {
+      "value": 875.7,
+      "low": 758.7,
+      "high": 992.7
+     }
+    }
+   },
+   {
+    "percent": 28,
+    "likely": {
+     "share": 0.28,
+     "reached": 28315,
+     "visits": {
+      "value": 6900.8,
+      "low": 6454.8,
+      "high": 7346.7
+     },
+     "purchases": {
+      "value": 915.8,
+      "low": 794.4,
+      "high": 1037.3
+     }
+    },
+    "corrected": {
+     "share": 0.28,
+     "reached": 29895,
+     "visits": {
+      "value": 6818.3,
+      "low": 6402.0,
+      "high": 7234.7
+     },
+     "purchases": {
+      "value": 879.8,
+      "low": 762.6,
+      "high": 997.0
+     }
+    }
+   },
+   {
+    "percent": 29,
+    "likely": {
+     "share": 0.29,
+     "reached": 28603,
+     "visits": {
+      "value": 6915.4,
+      "low": 6468.4,
+      "high": 7362.3
+     },
+     "purchases": {
+      "value": 918.1,
+      "low": 796.6,
+      "high": 1039.7
+     }
+    },
+    "corrected": {
+     "share": 0.29,
+     "reached": 29951,
+     "visits": {
+      "value": 6834.9,
+      "low": 6417.7,
+      "high": 7252.0
+     },
+     "purchases": {
+      "value": 878.3,
+      "low": 761.0,
+      "high": 995.7
+     }
+    }
+   },
+   {
+    "percent": 30,
+    "likely": {
+     "share": 0.3,
+     "reached": 28898,
+     "visits": {
+      "value": 6912.3,
+      "low": 6464.4,
+      "high": 7360.3
+     },
+     "purchases": {
+      "value": 913.2,
+      "low": 791.4,
+      "high": 1034.9
+     }
+    },
+    "corrected": {
+     "share": 0.3,
+     "reached": 30048,
+     "visits": {
+      "value": 6820.3,
+      "low": 6401.9,
+      "high": 7238.7
+     },
+     "purchases": {
+      "value": 874.4,
+      "low": 756.8,
+      "high": 992.0
+     }
+    }
+   },
+   {
+    "percent": 31,
+    "likely": {
+     "share": 0.31,
+     "reached": 29215,
+     "visits": {
+      "value": 6931.2,
+      "low": 6482.5,
+      "high": 7379.9
+     },
+     "purchases": {
+      "value": 911.1,
+      "low": 789.2,
+      "high": 1033.0
+     }
+    },
+    "corrected": {
+     "share": 0.31,
+     "reached": 30368,
+     "visits": {
+      "value": 6837.4,
+      "low": 6416.9,
+      "high": 7257.8
+     },
+     "purchases": {
+      "value": 872.9,
+      "low": 755.0,
+      "high": 990.8
+     }
+    }
+   },
+   {
+    "percent": 32,
+    "likely": {
+     "share": 0.32,
+     "reached": 29483,
+     "visits": {
+      "value": 6945.2,
+      "low": 6495.8,
+      "high": 7394.6
+     },
+     "purchases": {
+      "value": 908.4,
+      "low": 786.4,
+      "high": 1030.5
+     }
+    },
+    "corrected": {
+     "share": 0.32,
+     "reached": 30689,
+     "visits": {
+      "value": 6888.9,
+      "low": 6467.2,
+      "high": 7310.6
+     },
+     "purchases": {
+      "value": 879.1,
+      "low": 761.0,
+      "high": 997.2
+     }
+    }
+   },
+   {
+    "percent": 33,
+    "likely": {
+     "share": 0.33,
+     "reached": 29718,
+     "visits": {
+      "value": 6946.3,
+      "low": 6496.2,
+      "high": 7396.4
+     },
+     "purchases": {
+      "value": 907.4,
+      "low": 785.2,
+      "high": 1029.6
+     }
+    },
+    "corrected": {
+     "share": 0.33,
+     "reached": 31050,
+     "visits": {
+      "value": 6896.3,
+      "low": 6473.4,
+      "high": 7319.1
+     },
+     "purchases": {
+      "value": 879.1,
+      "low": 760.8,
+      "high": 997.4
+     }
+    }
+   },
+   {
+    "percent": 34,
+    "likely": {
+     "share": 0.34,
+     "reached": 29985,
+     "visits": {
+      "value": 6967.6,
+      "low": 6517.0,
+      "high": 7418.3
+     },
+     "purchases": {
+      "value": 911.1,
+      "low": 788.9,
+      "high": 1033.3
+     }
+    },
+    "corrected": {
+     "share": 0.34,
+     "reached": 31397,
+     "visits": {
+      "value": 6904.0,
+      "low": 6480.1,
+      "high": 7327.8
+     },
+     "purchases": {
+      "value": 881.8,
+      "low": 763.5,
+      "high": 1000.2
+     }
+    }
+   },
+   {
+    "percent": 35,
+    "likely": {
+     "share": 0.35,
+     "reached": 30222,
+     "visits": {
+      "value": 6989.8,
+      "low": 6538.7,
+      "high": 7441.0
+     },
+     "purchases": {
+      "value": 913.4,
+      "low": 791.2,
+      "high": 1035.6
+     }
+    },
+    "corrected": {
+     "share": 0.35,
+     "reached": 31499,
+     "visits": {
+      "value": 6914.7,
+      "low": 6490.1,
+      "high": 7339.3
+     },
+     "purchases": {
+      "value": 882.9,
+      "low": 764.4,
+      "high": 1001.3
+     }
+    }
+   },
+   {
+    "percent": 36,
+    "likely": {
+     "share": 0.36,
+     "reached": 30421,
+     "visits": {
+      "value": 6997.3,
+      "low": 6545.6,
+      "high": 7448.9
+     },
+     "purchases": {
+      "value": 915.2,
+      "low": 793.0,
+      "high": 1037.5
+     }
+    },
+    "corrected": {
+     "share": 0.36,
+     "reached": 31625,
+     "visits": {
+      "value": 6920.5,
+      "low": 6494.9,
+      "high": 7346.0
+     },
+     "purchases": {
+      "value": 882.0,
+      "low": 763.3,
+      "high": 1000.6
+     }
+    }
+   },
+   {
+    "percent": 37,
+    "likely": {
+     "share": 0.37,
+     "reached": 30613,
+     "visits": {
+      "value": 7012.9,
+      "low": 6560.9,
+      "high": 7465.0
+     },
+     "purchases": {
+      "value": 917.5,
+      "low": 795.2,
+      "high": 1039.8
+     }
+    },
+    "corrected": {
+     "share": 0.37,
+     "reached": 31890,
+     "visits": {
+      "value": 6931.5,
+      "low": 6505.2,
+      "high": 7357.8
+     },
+     "purchases": {
+      "value": 880.2,
+      "low": 761.4,
+      "high": 999.0
+     }
+    }
+   },
+   {
+    "percent": 38,
+    "likely": {
+     "share": 0.38,
+     "reached": 30762,
+     "visits": {
+      "value": 7023.4,
+      "low": 6570.9,
+      "high": 7475.8
+     },
+     "purchases": {
+      "value": 916.4,
+      "low": 794.1,
+      "high": 1038.8
+     }
+    },
+    "corrected": {
+     "share": 0.38,
+     "reached": 31951,
+     "visits": {
+      "value": 6944.8,
+      "low": 6517.7,
+      "high": 7371.9
+     },
+     "purchases": {
+      "value": 882.4,
+      "low": 763.6,
+      "high": 1001.3
+     }
+    }
+   },
+   {
+    "percent": 39,
+    "likely": {
+     "share": 0.39,
+     "reached": 30891,
+     "visits": {
+      "value": 7033.1,
+      "low": 6580.2,
+      "high": 7486.0
+     },
+     "purchases": {
+      "value": 919.6,
+      "low": 797.2,
+      "high": 1042.0
+     }
+    },
+    "corrected": {
+     "share": 0.39,
+     "reached": 31977,
+     "visits": {
+      "value": 6940.7,
+      "low": 6513.0,
+      "high": 7368.5
+     },
+     "purchases": {
+      "value": 885.6,
+      "low": 766.7,
+      "high": 1004.4
+     }
+    }
+   },
+   {
+    "percent": 40,
+    "likely": {
+     "share": 0.4,
+     "reached": 31086,
+     "visits": {
+      "value": 7027.9,
+      "low": 6574.6,
+      "high": 7481.2
+     },
+     "purchases": {
+      "value": 914.3,
+      "low": 791.7,
+      "high": 1036.9
+     }
+    },
+    "corrected": {
+     "share": 0.4,
+     "reached": 32049,
+     "visits": {
+      "value": 6940.1,
+      "low": 6511.6,
+      "high": 7368.7
+     },
+     "purchases": {
+      "value": 886.2,
+      "low": 767.3,
+      "high": 1005.1
+     }
+    }
+   },
+   {
+    "percent": 41,
+    "likely": {
+     "share": 0.41,
+     "reached": 31251,
+     "visits": {
+      "value": 7021.4,
+      "low": 6567.7,
+      "high": 7475.1
+     },
+     "purchases": {
+      "value": 911.9,
+      "low": 789.2,
+      "high": 1034.6
+     }
+    },
+    "corrected": {
+     "share": 0.41,
+     "reached": 32528,
+     "visits": {
+      "value": 6946.1,
+      "low": 6517.2,
+      "high": 7374.9
+     },
+     "purchases": {
+      "value": 888.6,
+      "low": 769.6,
+      "high": 1007.5
+     }
+    }
+   },
+   {
+    "percent": 42,
+    "likely": {
+     "share": 0.42,
+     "reached": 31400,
+     "visits": {
+      "value": 7025.2,
+      "low": 6571.1,
+      "high": 7479.3
+     },
+     "purchases": {
+      "value": 913.1,
+      "low": 790.4,
+      "high": 1035.9
+     }
+    },
+    "corrected": {
+     "share": 0.42,
+     "reached": 32881,
+     "visits": {
+      "value": 6942.7,
+      "low": 6513.5,
+      "high": 7371.9
+     },
+     "purchases": {
+      "value": 890.0,
+      "low": 771.1,
+      "high": 1009.0
+     }
+    }
+   },
+   {
+    "percent": 43,
+    "likely": {
+     "share": 0.43,
+     "reached": 31489,
+     "visits": {
+      "value": 7024.2,
+      "low": 6569.7,
+      "high": 7478.7
+     },
+     "purchases": {
+      "value": 912.8,
+      "low": 790.0,
+      "high": 1035.7
+     }
+    },
+    "corrected": {
+     "share": 0.43,
+     "reached": 33232,
+     "visits": {
+      "value": 6959.0,
+      "low": 6529.7,
+      "high": 7388.3
+     },
+     "purchases": {
+      "value": 890.9,
+      "low": 771.9,
+      "high": 1009.9
+     }
+    }
+   },
+   {
+    "percent": 44,
+    "likely": {
+     "share": 0.44,
+     "reached": 31588,
+     "visits": {
+      "value": 7021.8,
+      "low": 6566.9,
+      "high": 7476.7
+     },
+     "purchases": {
+      "value": 915.2,
+      "low": 792.3,
+      "high": 1038.0
+     }
+    },
+    "corrected": {
+     "share": 0.44,
+     "reached": 33355,
+     "visits": {
+      "value": 6973.8,
+      "low": 6544.3,
+      "high": 7403.2
+     },
+     "purchases": {
+      "value": 893.2,
+      "low": 774.2,
+      "high": 1012.2
+     }
+    }
+   },
+   {
+    "percent": 45,
+    "likely": {
+     "share": 0.45,
+     "reached": 31717,
+     "visits": {
+      "value": 7033.3,
+      "low": 6578.2,
+      "high": 7488.5
+     },
+     "purchases": {
+      "value": 915.0,
+      "low": 792.1,
+      "high": 1037.9
+     }
+    },
+    "corrected": {
+     "share": 0.45,
+     "reached": 33490,
+     "visits": {
+      "value": 6985.0,
+      "low": 6555.0,
+      "high": 7414.9
+     },
+     "purchases": {
+      "value": 891.9,
+      "low": 772.8,
+      "high": 1011.0
+     }
+    }
+   },
+   {
+    "percent": 46,
+    "likely": {
+     "share": 0.46,
+     "reached": 31823,
+     "visits": {
+      "value": 7033.0,
+      "low": 6577.5,
+      "high": 7488.5
+     },
+     "purchases": {
+      "value": 914.1,
+      "low": 791.1,
+      "high": 1037.1
+     }
+    },
+    "corrected": {
+     "share": 0.46,
+     "reached": 33564,
+     "visits": {
+      "value": 7012.0,
+      "low": 6581.4,
+      "high": 7442.6
+     },
+     "purchases": {
+      "value": 893.5,
+      "low": 774.3,
+      "high": 1012.7
+     }
+    }
+   },
+   {
+    "percent": 47,
+    "likely": {
+     "share": 0.47,
+     "reached": 31902,
+     "visits": {
+      "value": 7048.8,
+      "low": 6593.1,
+      "high": 7504.5
+     },
+     "purchases": {
+      "value": 915.1,
+      "low": 792.1,
+      "high": 1038.2
+     }
+    },
+    "corrected": {
+     "share": 0.47,
+     "reached": 33587,
+     "visits": {
+      "value": 7027.3,
+      "low": 6596.4,
+      "high": 7458.1
+     },
+     "purchases": {
+      "value": 890.9,
+      "low": 771.5,
+      "high": 1010.2
+     }
+    }
+   },
+   {
+    "percent": 48,
+    "likely": {
+     "share": 0.48,
+     "reached": 32032,
+     "visits": {
+      "value": 7060.8,
+      "low": 6604.9,
+      "high": 7516.7
+     },
+     "purchases": {
+      "value": 915.6,
+      "low": 792.5,
+      "high": 1038.7
+     }
+    },
+    "corrected": {
+     "share": 0.48,
+     "reached": 33609,
+     "visits": {
+      "value": 7035.6,
+      "low": 6604.4,
+      "high": 7466.8
+     },
+     "purchases": {
+      "value": 892.2,
+      "low": 772.9,
+      "high": 1011.6
+     }
+    }
+   },
+   {
+    "percent": 49,
+    "likely": {
+     "share": 0.49,
+     "reached": 32202,
+     "visits": {
+      "value": 7069.8,
+      "low": 6613.7,
+      "high": 7526.0
+     },
+     "purchases": {
+      "value": 917.3,
+      "low": 794.2,
+      "high": 1040.4
+     }
+    },
+    "corrected": {
+     "share": 0.49,
+     "reached": 33635,
+     "visits": {
+      "value": 7038.4,
+      "low": 6606.8,
+      "high": 7470.0
+     },
+     "purchases": {
+      "value": 894.5,
+      "low": 775.2,
+      "high": 1013.9
+     }
+    }
+   },
+   {
+    "percent": 50,
+    "likely": {
+     "share": 0.5,
+     "reached": 32326,
+     "visits": {
+      "value": 7068.9,
+      "low": 6612.5,
+      "high": 7525.3
+     },
+     "purchases": {
+      "value": 918.8,
+      "low": 795.7,
+      "high": 1041.9
+     }
+    },
+    "corrected": {
+     "share": 0.5,
+     "reached": 33654,
+     "visits": {
+      "value": 7040.4,
+      "low": 6608.5,
+      "high": 7472.2
+     },
+     "purchases": {
+      "value": 896.2,
+      "low": 776.9,
+      "high": 1015.5
+     }
+    }
+   },
+   {
+    "percent": 51,
+    "likely": {
+     "share": 0.51,
+     "reached": 32486,
+     "visits": {
+      "value": 7071.4,
+      "low": 6614.8,
+      "high": 7528.1
+     },
+     "purchases": {
+      "value": 922.2,
+      "low": 799.0,
+      "high": 1045.3
+     }
+    },
+    "corrected": {
+     "share": 0.51,
+     "reached": 33675,
+     "visits": {
+      "value": 7042.3,
+      "low": 6610.0,
+      "high": 7474.5
+     },
+     "purchases": {
+      "value": 896.3,
+      "low": 776.9,
+      "high": 1015.7
+     }
+    }
+   },
+   {
+    "percent": 52,
+    "likely": {
+     "share": 0.52,
+     "reached": 32681,
+     "visits": {
+      "value": 7082.5,
+      "low": 6625.7,
+      "high": 7539.3
+     },
+     "purchases": {
+      "value": 922.0,
+      "low": 798.8,
+      "high": 1045.2
+     }
+    },
+    "corrected": {
+     "share": 0.52,
+     "reached": 33728,
+     "visits": {
+      "value": 7052.9,
+      "low": 6620.0,
+      "high": 7485.8
+     },
+     "purchases": {
+      "value": 898.9,
+      "low": 779.5,
+      "high": 1018.4
+     }
+    }
+   },
+   {
+    "percent": 53,
+    "likely": {
+     "share": 0.53,
+     "reached": 32938,
+     "visits": {
+      "value": 7095.7,
+      "low": 6638.8,
+      "high": 7552.6
+     },
+     "purchases": {
+      "value": 923.4,
+      "low": 800.3,
+      "high": 1046.6
+     }
+    },
+    "corrected": {
+     "share": 0.53,
+     "reached": 33773,
+     "visits": {
+      "value": 7045.8,
+      "low": 6612.4,
+      "high": 7479.2
+     },
+     "purchases": {
+      "value": 900.5,
+      "low": 781.0,
+      "high": 1020.0
+     }
+    }
+   },
+   {
+    "percent": 54,
+    "likely": {
+     "share": 0.54,
+     "reached": 33199,
+     "visits": {
+      "value": 7107.0,
+      "low": 6649.9,
+      "high": 7564.0
+     },
+     "purchases": {
+      "value": 921.7,
+      "low": 798.4,
+      "high": 1044.9
+     }
+    },
+    "corrected": {
+     "share": 0.54,
+     "reached": 33820,
+     "visits": {
+      "value": 7058.7,
+      "low": 6624.9,
+      "high": 7492.6
+     },
+     "purchases": {
+      "value": 904.1,
+      "low": 784.6,
+      "high": 1023.7
+     }
+    }
+   },
+   {
+    "percent": 55,
+    "likely": {
+     "share": 0.55,
+     "reached": 33399,
+     "visits": {
+      "value": 7117.9,
+      "low": 6660.8,
+      "high": 7575.1
+     },
+     "purchases": {
+      "value": 921.2,
+      "low": 797.9,
+      "high": 1044.5
+     }
+    },
+    "corrected": {
+     "share": 0.55,
+     "reached": 33867,
+     "visits": {
+      "value": 7084.1,
+      "low": 6649.9,
+      "high": 7518.2
+     },
+     "purchases": {
+      "value": 905.7,
+      "low": 786.1,
+      "high": 1025.3
+     }
+    }
+   },
+   {
+    "percent": 56,
+    "likely": {
+     "share": 0.56,
+     "reached": 33574,
+     "visits": {
+      "value": 7131.9,
+      "low": 6674.6,
+      "high": 7589.1
+     },
+     "purchases": {
+      "value": 924.2,
+      "low": 800.9,
+      "high": 1047.5
+     }
+    },
+    "corrected": {
+     "share": 0.56,
+     "reached": 33907,
+     "visits": {
+      "value": 7093.3,
+      "low": 6658.7,
+      "high": 7528.0
+     },
+     "purchases": {
+      "value": 904.3,
+      "low": 784.6,
+      "high": 1024.0
+     }
+    }
+   },
+   {
+    "percent": 57,
+    "likely": {
+     "share": 0.57,
+     "reached": 33781,
+     "visits": {
+      "value": 7141.4,
+      "low": 6684.1,
+      "high": 7598.8
+     },
+     "purchases": {
+      "value": 924.3,
+      "low": 801.0,
+      "high": 1047.7
+     }
+    },
+    "corrected": {
+     "share": 0.57,
+     "reached": 33938,
+     "visits": {
+      "value": 7096.6,
+      "low": 6662.0,
+      "high": 7531.3
+     },
+     "purchases": {
+      "value": 905.7,
+      "low": 786.0,
+      "high": 1025.4
+     }
+    }
+   },
+   {
+    "percent": 58,
+    "likely": {
+     "share": 0.58,
+     "reached": 33948,
+     "visits": {
+      "value": 7143.8,
+      "low": 6686.4,
+      "high": 7601.3
+     },
+     "purchases": {
+      "value": 923.3,
+      "low": 799.9,
+      "high": 1046.7
+     }
+    },
+    "corrected": {
+     "share": 0.58,
+     "reached": 33967,
+     "visits": {
+      "value": 7095.1,
+      "low": 6660.3,
+      "high": 7529.8
+     },
+     "purchases": {
+      "value": 904.4,
+      "low": 784.7,
+      "high": 1024.2
+     }
+    }
+   },
+   {
+    "percent": 59,
+    "likely": {
+     "share": 0.59,
+     "reached": 34084,
+     "visits": {
+      "value": 7147.6,
+      "low": 6690.1,
+      "high": 7605.2
+     },
+     "purchases": {
+      "value": 924.5,
+      "low": 801.1,
+      "high": 1047.9
+     }
+    },
+    "corrected": {
+     "share": 0.59,
+     "reached": 33993,
+     "visits": {
+      "value": 7100.6,
+      "low": 6665.8,
+      "high": 7535.4
+     },
+     "purchases": {
+      "value": 905.0,
+      "low": 785.2,
+      "high": 1024.7
+     }
+    }
+   },
+   {
+    "percent": 60,
+    "likely": {
+     "share": 0.6,
+     "reached": 34242,
+     "visits": {
+      "value": 7153.7,
+      "low": 6696.1,
+      "high": 7611.3
+     },
+     "purchases": {
+      "value": 923.7,
+      "low": 800.3,
+      "high": 1047.2
+     }
+    },
+    "corrected": {
+     "share": 0.6,
+     "reached": 34020,
+     "visits": {
+      "value": 7104.3,
+      "low": 6669.4,
+      "high": 7539.2
+     },
+     "purchases": {
+      "value": 906.4,
+      "low": 786.6,
+      "high": 1026.1
+     }
+    }
+   },
+   {
+    "percent": 61,
+    "likely": {
+     "share": 0.61,
+     "reached": 34371,
+     "visits": {
+      "value": 7152.6,
+      "low": 6694.8,
+      "high": 7610.3
+     },
+     "purchases": {
+      "value": 923.3,
+      "low": 799.8,
+      "high": 1046.7
+     }
+    },
+    "corrected": {
+     "share": 0.61,
+     "reached": 34043,
+     "visits": {
+      "value": 7111.5,
+      "low": 6676.6,
+      "high": 7546.4
+     },
+     "purchases": {
+      "value": 906.1,
+      "low": 786.3,
+      "high": 1026.0
+     }
+    }
+   },
+   {
+    "percent": 62,
+    "likely": {
+     "share": 0.62,
+     "reached": 34530,
+     "visits": {
+      "value": 7153.3,
+      "low": 6695.5,
+      "high": 7611.1
+     },
+     "purchases": {
+      "value": 921.9,
+      "low": 798.4,
+      "high": 1045.5
+     }
+    },
+    "corrected": {
+     "share": 0.62,
+     "reached": 34069,
+     "visits": {
+      "value": 7111.9,
+      "low": 6676.9,
+      "high": 7546.8
+     },
+     "purchases": {
+      "value": 905.4,
+      "low": 785.6,
+      "high": 1025.3
+     }
+    }
+   },
+   {
+    "percent": 63,
+    "likely": {
+     "share": 0.63,
+     "reached": 34617,
+     "visits": {
+      "value": 7161.7,
+      "low": 6703.9,
+      "high": 7619.6
+     },
+     "purchases": {
+      "value": 922.8,
+      "low": 799.3,
+      "high": 1046.3
+     }
+    },
+    "corrected": {
+     "share": 0.63,
+     "reached": 34101,
+     "visits": {
+      "value": 7116.8,
+      "low": 6681.8,
+      "high": 7551.8
+     },
+     "purchases": {
+      "value": 904.7,
+      "low": 784.8,
+      "high": 1024.6
+     }
+    }
+   },
+   {
+    "percent": 64,
+    "likely": {
+     "share": 0.64,
+     "reached": 34719,
+     "visits": {
+      "value": 7164.2,
+      "low": 6706.3,
+      "high": 7622.1
+     },
+     "purchases": {
+      "value": 921.5,
+      "low": 797.9,
+      "high": 1045.1
+     }
+    },
+    "corrected": {
+     "share": 0.64,
+     "reached": 34130,
+     "visits": {
+      "value": 7120.5,
+      "low": 6685.5,
+      "high": 7555.6
+     },
+     "purchases": {
+      "value": 905.0,
+      "low": 785.1,
+      "high": 1024.9
+     }
+    }
+   },
+   {
+    "percent": 65,
+    "likely": {
+     "share": 0.65,
+     "reached": 34784,
+     "visits": {
+      "value": 7166.7,
+      "low": 6708.7,
+      "high": 7624.7
+     },
+     "purchases": {
+      "value": 922.6,
+      "low": 799.0,
+      "high": 1046.2
+     }
+    },
+    "corrected": {
+     "share": 0.65,
+     "reached": 34157,
+     "visits": {
+      "value": 7128.0,
+      "low": 6693.0,
+      "high": 7563.1
+     },
+     "purchases": {
+      "value": 905.5,
+      "low": 785.6,
+      "high": 1025.4
+     }
+    }
+   },
+   {
+    "percent": 66,
+    "likely": {
+     "share": 0.66,
+     "reached": 34857,
+     "visits": {
+      "value": 7172.6,
+      "low": 6714.6,
+      "high": 7630.6
+     },
+     "purchases": {
+      "value": 922.6,
+      "low": 799.0,
+      "high": 1046.2
+     }
+    },
+    "corrected": {
+     "share": 0.66,
+     "reached": 34184,
+     "visits": {
+      "value": 7128.5,
+      "low": 6693.3,
+      "high": 7563.6
+     },
+     "purchases": {
+      "value": 906.1,
+      "low": 786.2,
+      "high": 1026.0
+     }
+    }
+   },
+   {
+    "percent": 67,
+    "likely": {
+     "share": 0.67,
+     "reached": 34891,
+     "visits": {
+      "value": 7182.2,
+      "low": 6724.1,
+      "high": 7640.3
+     },
+     "purchases": {
+      "value": 923.4,
+      "low": 799.9,
+      "high": 1047.0
+     }
+    },
+    "corrected": {
+     "share": 0.67,
+     "reached": 34209,
+     "visits": {
+      "value": 7132.1,
+      "low": 6696.9,
+      "high": 7567.3
+     },
+     "purchases": {
+      "value": 904.8,
+      "low": 784.8,
+      "high": 1024.7
+     }
+    }
+   },
+   {
+    "percent": 68,
+    "likely": {
+     "share": 0.68,
+     "reached": 34920,
+     "visits": {
+      "value": 7191.8,
+      "low": 6733.7,
+      "high": 7649.8
+     },
+     "purchases": {
+      "value": 923.4,
+      "low": 799.8,
+      "high": 1047.0
+     }
+    },
+    "corrected": {
+     "share": 0.68,
+     "reached": 34235,
+     "visits": {
+      "value": 7141.4,
+      "low": 6706.2,
+      "high": 7576.6
+     },
+     "purchases": {
+      "value": 905.4,
+      "low": 785.4,
+      "high": 1025.3
+     }
+    }
+   },
+   {
+    "percent": 69,
+    "likely": {
+     "share": 0.69,
+     "reached": 34952,
+     "visits": {
+      "value": 7191.4,
+      "low": 6733.3,
+      "high": 7649.6
+     },
+     "purchases": {
+      "value": 922.4,
+      "low": 798.8,
+      "high": 1046.1
+     }
+    },
+    "corrected": {
+     "share": 0.69,
+     "reached": 34256,
+     "visits": {
+      "value": 7136.9,
+      "low": 6701.6,
+      "high": 7572.3
+     },
+     "purchases": {
+      "value": 905.9,
+      "low": 785.9,
+      "high": 1025.8
+     }
+    }
+   },
+   {
+    "percent": 70,
+    "likely": {
+     "share": 0.7,
+     "reached": 34973,
+     "visits": {
+      "value": 7196.6,
+      "low": 6738.4,
+      "high": 7654.8
+     },
+     "purchases": {
+      "value": 922.7,
+      "low": 799.1,
+      "high": 1046.4
+     }
+    },
+    "corrected": {
+     "share": 0.7,
+     "reached": 34288,
+     "visits": {
+      "value": 7144.5,
+      "low": 6709.1,
+      "high": 7579.8
+     },
+     "purchases": {
+      "value": 906.0,
+      "low": 786.0,
+      "high": 1026.0
+     }
+    }
+   },
+   {
+    "percent": 71,
+    "likely": {
+     "share": 0.71,
+     "reached": 34997,
+     "visits": {
+      "value": 7193.6,
+      "low": 6735.4,
+      "high": 7651.9
+     },
+     "purchases": {
+      "value": 923.0,
+      "low": 799.4,
+      "high": 1046.7
+     }
+    },
+    "corrected": {
+     "share": 0.71,
+     "reached": 34311,
+     "visits": {
+      "value": 7148.2,
+      "low": 6712.8,
+      "high": 7583.6
+     },
+     "purchases": {
+      "value": 906.0,
+      "low": 786.0,
+      "high": 1026.0
+     }
+    }
+   },
+   {
+    "percent": 72,
+    "likely": {
+     "share": 0.72,
+     "reached": 35018,
+     "visits": {
+      "value": 7196.7,
+      "low": 6738.3,
+      "high": 7655.0
+     },
+     "purchases": {
+      "value": 922.6,
+      "low": 798.9,
+      "high": 1046.3
+     }
+    },
+    "corrected": {
+     "share": 0.72,
+     "reached": 34336,
+     "visits": {
+      "value": 7147.6,
+      "low": 6712.1,
+      "high": 7583.1
+     },
+     "purchases": {
+      "value": 907.7,
+      "low": 787.7,
+      "high": 1027.7
+     }
+    }
+   },
+   {
+    "percent": 73,
+    "likely": {
+     "share": 0.73,
+     "reached": 35044,
+     "visits": {
+      "value": 7201.9,
+      "low": 6743.6,
+      "high": 7660.3
+     },
+     "purchases": {
+      "value": 923.2,
+      "low": 799.5,
+      "high": 1046.8
+     }
+    },
+    "corrected": {
+     "share": 0.73,
+     "reached": 34363,
+     "visits": {
+      "value": 7153.2,
+      "low": 6717.7,
+      "high": 7588.8
+     },
+     "purchases": {
+      "value": 907.7,
+      "low": 787.7,
+      "high": 1027.7
+     }
+    }
+   },
+   {
+    "percent": 74,
+    "likely": {
+     "share": 0.74,
+     "reached": 35061,
+     "visits": {
+      "value": 7200.6,
+      "low": 6742.2,
+      "high": 7659.0
+     },
+     "purchases": {
+      "value": 923.4,
+      "low": 799.7,
+      "high": 1047.1
+     }
+    },
+    "corrected": {
+     "share": 0.74,
+     "reached": 34387,
+     "visits": {
+      "value": 7154.5,
+      "low": 6718.9,
+      "high": 7590.1
+     },
+     "purchases": {
+      "value": 906.1,
+      "low": 786.0,
+      "high": 1026.1
+     }
+    }
+   },
+   {
+    "percent": 75,
+    "likely": {
+     "share": 0.75,
+     "reached": 35078,
+     "visits": {
+      "value": 7195.8,
+      "low": 6737.4,
+      "high": 7654.3
+     },
+     "purchases": {
+      "value": 921.8,
+      "low": 798.1,
+      "high": 1045.6
+     }
+    },
+    "corrected": {
+     "share": 0.75,
+     "reached": 34415,
+     "visits": {
+      "value": 7157.3,
+      "low": 6721.7,
+      "high": 7593.0
+     },
+     "purchases": {
+      "value": 907.5,
+      "low": 787.4,
+      "high": 1027.5
+     }
+    }
+   },
+   {
+    "percent": 76,
+    "likely": {
+     "share": 0.76,
+     "reached": 35093,
+     "visits": {
+      "value": 7197.3,
+      "low": 6738.8,
+      "high": 7655.8
+     },
+     "purchases": {
+      "value": 923.3,
+      "low": 799.5,
+      "high": 1047.0
+     }
+    },
+    "corrected": {
+     "share": 0.76,
+     "reached": 34438,
+     "visits": {
+      "value": 7160.4,
+      "low": 6724.7,
+      "high": 7596.1
+     },
+     "purchases": {
+      "value": 908.3,
+      "low": 788.3,
+      "high": 1028.4
+     }
+    }
+   },
+   {
+    "percent": 77,
+    "likely": {
+     "share": 0.77,
+     "reached": 35110,
+     "visits": {
+      "value": 7200.3,
+      "low": 6741.7,
+      "high": 7658.8
+     },
+     "purchases": {
+      "value": 924.3,
+      "low": 800.6,
+      "high": 1048.1
+     }
+    },
+    "corrected": {
+     "share": 0.77,
+     "reached": 34465,
+     "visits": {
+      "value": 7166.0,
+      "low": 6730.2,
+      "high": 7601.7
+     },
+     "purchases": {
+      "value": 906.0,
+      "low": 785.9,
+      "high": 1026.1
+     }
+    }
+   },
+   {
+    "percent": 78,
+    "likely": {
+     "share": 0.78,
+     "reached": 35125,
+     "visits": {
+      "value": 7207.0,
+      "low": 6748.4,
+      "high": 7665.5
+     },
+     "purchases": {
+      "value": 924.9,
+      "low": 801.2,
+      "high": 1048.6
+     }
+    },
+    "corrected": {
+     "share": 0.78,
+     "reached": 34495,
+     "visits": {
+      "value": 7167.0,
+      "low": 6731.2,
+      "high": 7602.8
+     },
+     "purchases": {
+      "value": 904.0,
+      "low": 783.8,
+      "high": 1024.2
+     }
+    }
+   },
+   {
+    "percent": 79,
+    "likely": {
+     "share": 0.79,
+     "reached": 35143,
+     "visits": {
+      "value": 7206.1,
+      "low": 6747.5,
+      "high": 7664.8
+     },
+     "purchases": {
+      "value": 923.6,
+      "low": 799.8,
+      "high": 1047.3
+     }
+    },
+    "corrected": {
+     "share": 0.79,
+     "reached": 34516,
+     "visits": {
+      "value": 7171.2,
+      "low": 6735.4,
+      "high": 7607.0
+     },
+     "purchases": {
+      "value": 904.8,
+      "low": 784.6,
+      "high": 1025.1
+     }
+    }
+   },
+   {
+    "percent": 80,
+    "likely": {
+     "share": 0.8,
+     "reached": 35155,
+     "visits": {
+      "value": 7206.0,
+      "low": 6747.3,
+      "high": 7664.7
+     },
+     "purchases": {
+      "value": 922.3,
+      "low": 798.5,
+      "high": 1046.1
+     }
+    },
+    "corrected": {
+     "share": 0.8,
+     "reached": 34543,
+     "visits": {
+      "value": 7175.4,
+      "low": 6739.5,
+      "high": 7611.2
+     },
+     "purchases": {
+      "value": 903.8,
+      "low": 783.6,
+      "high": 1024.1
+     }
+    }
+   },
+   {
+    "percent": 81,
+    "likely": {
+     "share": 0.81,
+     "reached": 35168,
+     "visits": {
+      "value": 7209.7,
+      "low": 6751.0,
+      "high": 7668.4
+     },
+     "purchases": {
+      "value": 922.9,
+      "low": 799.1,
+      "high": 1046.7
+     }
+    },
+    "corrected": {
+     "share": 0.81,
+     "reached": 34574,
+     "visits": {
+      "value": 7176.2,
+      "low": 6740.3,
+      "high": 7612.1
+     },
+     "purchases": {
+      "value": 904.9,
+      "low": 784.7,
+      "high": 1025.2
+     }
+    }
+   },
+   {
+    "percent": 82,
+    "likely": {
+     "share": 0.82,
+     "reached": 35182,
+     "visits": {
+      "value": 7209.0,
+      "low": 6750.2,
+      "high": 7667.7
+     },
+     "purchases": {
+      "value": 920.6,
+      "low": 796.7,
+      "high": 1044.5
+     }
+    },
+    "corrected": {
+     "share": 0.82,
+     "reached": 34600,
+     "visits": {
+      "value": 7181.0,
+      "low": 6745.1,
+      "high": 7617.0
+     },
+     "purchases": {
+      "value": 904.7,
+      "low": 784.4,
+      "high": 1025.1
+     }
+    }
+   },
+   {
+    "percent": 83,
+    "likely": {
+     "share": 0.83,
+     "reached": 35194,
+     "visits": {
+      "value": 7214.9,
+      "low": 6756.1,
+      "high": 7673.7
+     },
+     "purchases": {
+      "value": 921.4,
+      "low": 797.5,
+      "high": 1045.3
+     }
+    },
+    "corrected": {
+     "share": 0.83,
+     "reached": 34626,
+     "visits": {
+      "value": 7185.4,
+      "low": 6749.4,
+      "high": 7621.4
+     },
+     "purchases": {
+      "value": 905.3,
+      "low": 785.0,
+      "high": 1025.6
+     }
+    }
+   },
+   {
+    "percent": 84,
+    "likely": {
+     "share": 0.84,
+     "reached": 35207,
+     "visits": {
+      "value": 7215.1,
+      "low": 6756.3,
+      "high": 7673.9
+     },
+     "purchases": {
+      "value": 920.4,
+      "low": 796.5,
+      "high": 1044.3
+     }
+    },
+    "corrected": {
+     "share": 0.84,
+     "reached": 34651,
+     "visits": {
+      "value": 7188.9,
+      "low": 6752.9,
+      "high": 7625.0
+     },
+     "purchases": {
+      "value": 905.6,
+      "low": 785.3,
+      "high": 1025.9
+     }
+    }
+   },
+   {
+    "percent": 85,
+    "likely": {
+     "share": 0.85,
+     "reached": 35223,
+     "visits": {
+      "value": 7215.3,
+      "low": 6756.5,
+      "high": 7674.2
+     },
+     "purchases": {
+      "value": 921.5,
+      "low": 797.6,
+      "high": 1045.4
+     }
+    },
+    "corrected": {
+     "share": 0.85,
+     "reached": 34682,
+     "visits": {
+      "value": 7188.1,
+      "low": 6752.0,
+      "high": 7624.2
+     },
+     "purchases": {
+      "value": 906.4,
+      "low": 786.1,
+      "high": 1026.8
+     }
+    }
+   },
+   {
+    "percent": 86,
+    "likely": {
+     "share": 0.86,
+     "reached": 35235,
+     "visits": {
+      "value": 7222.3,
+      "low": 6763.4,
+      "high": 7681.1
+     },
+     "purchases": {
+      "value": 922.1,
+      "low": 798.1,
+      "high": 1046.0
+     }
+    },
+    "corrected": {
+     "share": 0.86,
+     "reached": 34708,
+     "visits": {
+      "value": 7188.8,
+      "low": 6752.6,
+      "high": 7624.9
+     },
+     "purchases": {
+      "value": 905.1,
+      "low": 784.8,
+      "high": 1025.5
+     }
+    }
+   },
+   {
+    "percent": 87,
+    "likely": {
+     "share": 0.87,
+     "reached": 35244,
+     "visits": {
+      "value": 7223.2,
+      "low": 6764.3,
+      "high": 7682.1
+     },
+     "purchases": {
+      "value": 922.3,
+      "low": 798.4,
+      "high": 1046.3
+     }
+    },
+    "corrected": {
+     "share": 0.87,
+     "reached": 34740,
+     "visits": {
+      "value": 7187.3,
+      "low": 6751.1,
+      "high": 7623.6
+     },
+     "purchases": {
+      "value": 905.7,
+      "low": 785.3,
+      "high": 1026.0
+     }
+    }
+   },
+   {
+    "percent": 88,
+    "likely": {
+     "share": 0.88,
+     "reached": 35254,
+     "visits": {
+      "value": 7228.4,
+      "low": 6769.5,
+      "high": 7687.3
+     },
+     "purchases": {
+      "value": 923.7,
+      "low": 799.8,
+      "high": 1047.7
+     }
+    },
+    "corrected": {
+     "share": 0.88,
+     "reached": 34766,
+     "visits": {
+      "value": 7190.3,
+      "low": 6754.0,
+      "high": 7626.6
+     },
+     "purchases": {
+      "value": 905.9,
+      "low": 785.5,
+      "high": 1026.3
+     }
+    }
+   },
+   {
+    "percent": 89,
+    "likely": {
+     "share": 0.89,
+     "reached": 35265,
+     "visits": {
+      "value": 7227.5,
+      "low": 6768.6,
+      "high": 7686.5
+     },
+     "purchases": {
+      "value": 924.5,
+      "low": 800.6,
+      "high": 1048.5
+     }
+    },
+    "corrected": {
+     "share": 0.89,
+     "reached": 34794,
+     "visits": {
+      "value": 7197.6,
+      "low": 6761.3,
+      "high": 7633.9
+     },
+     "purchases": {
+      "value": 905.9,
+      "low": 785.5,
+      "high": 1026.3
+     }
+    }
+   },
+   {
+    "percent": 90,
+    "likely": {
+     "share": 0.9,
+     "reached": 35278,
+     "visits": {
+      "value": 7223.1,
+      "low": 6764.1,
+      "high": 7682.1
+     },
+     "purchases": {
+      "value": 923.8,
+      "low": 799.8,
+      "high": 1047.8
+     }
+    },
+    "corrected": {
+     "share": 0.9,
+     "reached": 34823,
+     "visits": {
+      "value": 7202.9,
+      "low": 6766.5,
+      "high": 7639.2
+     },
+     "purchases": {
+      "value": 906.2,
+      "low": 785.8,
+      "high": 1026.5
+     }
+    }
+   },
+   {
+    "percent": 91,
+    "likely": {
+     "share": 0.91,
+     "reached": 35288,
+     "visits": {
+      "value": 7226.8,
+      "low": 6767.8,
+      "high": 7685.9
+     },
+     "purchases": {
+      "value": 924.9,
+      "low": 800.9,
+      "high": 1048.9
+     }
+    },
+    "corrected": {
+     "share": 0.91,
+     "reached": 34851,
+     "visits": {
+      "value": 7197.9,
+      "low": 6761.5,
+      "high": 7634.4
+     },
+     "purchases": {
+      "value": 906.7,
+      "low": 786.3,
+      "high": 1027.1
+     }
+    }
+   },
+   {
+    "percent": 92,
+    "likely": {
+     "share": 0.92,
+     "reached": 35296,
+     "visits": {
+      "value": 7224.3,
+      "low": 6765.2,
+      "high": 7683.4
+     },
+     "purchases": {
+      "value": 925.8,
+      "low": 801.8,
+      "high": 1049.8
+     }
+    },
+    "corrected": {
+     "share": 0.92,
+     "reached": 34874,
+     "visits": {
+      "value": 7200.2,
+      "low": 6763.7,
+      "high": 7636.7
+     },
+     "purchases": {
+      "value": 907.8,
+      "low": 787.5,
+      "high": 1028.2
+     }
+    }
+   },
+   {
+    "percent": 93,
+    "likely": {
+     "share": 0.93,
+     "reached": 35304,
+     "visits": {
+      "value": 7224.8,
+      "low": 6765.7,
+      "high": 7684.0
+     },
+     "purchases": {
+      "value": 926.9,
+      "low": 802.9,
+      "high": 1050.9
+     }
+    },
+    "corrected": {
+     "share": 0.93,
+     "reached": 34897,
+     "visits": {
+      "value": 7205.9,
+      "low": 6769.3,
+      "high": 7642.4
+     },
+     "purchases": {
+      "value": 908.4,
+      "low": 788.0,
+      "high": 1028.8
+     }
+    }
+   },
+   {
+    "percent": 94,
+    "likely": {
+     "share": 0.94,
+     "reached": 35312,
+     "visits": {
+      "value": 7229.1,
+      "low": 6769.9,
+      "high": 7688.3
+     },
+     "purchases": {
+      "value": 925.5,
+      "low": 801.5,
+      "high": 1049.6
+     }
+    },
+    "corrected": {
+     "share": 0.94,
+     "reached": 34924,
+     "visits": {
+      "value": 7203.5,
+      "low": 6766.9,
+      "high": 7640.1
+     },
+     "purchases": {
+      "value": 909.5,
+      "low": 789.1,
+      "high": 1029.9
+     }
+    }
+   },
+   {
+    "percent": 95,
+    "likely": {
+     "share": 0.95,
+     "reached": 35321,
+     "visits": {
+      "value": 7232.4,
+      "low": 6773.3,
+      "high": 7691.6
+     },
+     "purchases": {
+      "value": 926.4,
+      "low": 802.3,
+      "high": 1050.4
+     }
+    },
+    "corrected": {
+     "share": 0.95,
+     "reached": 34952,
+     "visits": {
+      "value": 7204.7,
+      "low": 6768.0,
+      "high": 7641.4
+     },
+     "purchases": {
+      "value": 906.9,
+      "low": 786.5,
+      "high": 1027.4
+     }
+    }
+   },
+   {
+    "percent": 96,
+    "likely": {
+     "share": 0.96,
+     "reached": 35328,
+     "visits": {
+      "value": 7234.0,
+      "low": 6774.8,
+      "high": 7693.2
+     },
+     "purchases": {
+      "value": 926.9,
+      "low": 802.9,
+      "high": 1051.0
+     }
+    },
+    "corrected": {
+     "share": 0.96,
+     "reached": 34976,
+     "visits": {
+      "value": 7200.3,
+      "low": 6763.5,
+      "high": 7637.0
+     },
+     "purchases": {
+      "value": 905.9,
+      "low": 785.4,
+      "high": 1026.4
+     }
+    }
+   },
+   {
+    "percent": 97,
+    "likely": {
+     "share": 0.97,
+     "reached": 35335,
+     "visits": {
+      "value": 7234.7,
+      "low": 6775.4,
+      "high": 7693.9
+     },
+     "purchases": {
+      "value": 927.2,
+      "low": 803.1,
+      "high": 1051.2
+     }
+    },
+    "corrected": {
+     "share": 0.97,
+     "reached": 35000,
+     "visits": {
+      "value": 7207.8,
+      "low": 6771.1,
+      "high": 7644.6
+     },
+     "purchases": {
+      "value": 905.9,
+      "low": 785.4,
+      "high": 1026.4
+     }
+    }
+   },
+   {
+    "percent": 98,
+    "likely": {
+     "share": 0.98,
+     "reached": 35345,
+     "visits": {
+      "value": 7236.4,
+      "low": 6777.2,
+      "high": 7695.7
+     },
+     "purchases": {
+      "value": 927.3,
+      "low": 803.2,
+      "high": 1051.4
+     }
+    },
+    "corrected": {
+     "share": 0.98,
+     "reached": 35032,
+     "visits": {
+      "value": 7208.9,
+      "low": 6772.1,
+      "high": 7645.7
+     },
+     "purchases": {
+      "value": 906.5,
+      "low": 786.0,
+      "high": 1027.0
+     }
+    }
+   },
+   {
+    "percent": 99,
+    "likely": {
+     "share": 0.99,
+     "reached": 35352,
+     "visits": {
+      "value": 7239.5,
+      "low": 6780.3,
+      "high": 7698.8
+     },
+     "purchases": {
+      "value": 927.5,
+      "low": 803.4,
+      "high": 1051.6
+     }
+    },
+    "corrected": {
+     "share": 0.99,
+     "reached": 35166,
+     "visits": {
+      "value": 7234.1,
+      "low": 6789.6,
+      "high": 7678.6
+     },
+     "purchases": {
+      "value": 912.8,
+      "low": 791.1,
+      "high": 1034.6
+     }
+    }
+   },
+   {
+    "percent": 100,
+    "likely": {
+     "share": 1.0,
+     "reached": 35359,
+     "visits": {
+      "value": 7238.0,
+      "low": 6778.7,
+      "high": 7697.3
+     },
+     "purchases": {
+      "value": 927.8,
+      "low": 803.7,
+      "high": 1051.9
+     }
+    },
+    "corrected": {
+     "share": 1.0,
+     "reached": 35359,
+     "visits": {
+      "value": 7238.0,
+      "low": 6778.7,
+      "high": 7697.3
+     },
+     "purchases": {
+      "value": 927.8,
+      "low": 803.7,
+      "high": 1051.9
+     }
+    }
+   }
+  ],
+  "reach": [
+   {
+    "percent": 1,
+    "likely": {
+     "share": 0.00069,
+     "reached": 354,
+     "visits": {
+      "value": 39.6,
+      "low": 8.9,
+      "high": 70.3
+     },
+     "purchases": {
+      "value": 51.2,
+      "low": 20.1,
+      "high": 82.3
+     }
+    },
+    "corrected": {
+     "share": 0.00051,
+     "reached": 354,
+     "visits": {
+      "value": 145.1,
+      "low": 107.1,
+      "high": 183.2
+     },
+     "purchases": {
+      "value": 9.5,
+      "low": -2.1,
+      "high": 21.1
+     }
+    }
+   },
+   {
+    "percent": 2,
+    "likely": {
+     "share": 0.00163,
+     "reached": 707,
+     "visits": {
+      "value": 91.4,
+      "low": 40.2,
+      "high": 142.6
+     },
+     "purchases": {
+      "value": 102.1,
+      "low": 58.6,
+      "high": 145.7
+     }
+    },
+    "corrected": {
+     "share": 0.00107,
+     "reached": 707,
+     "visits": {
+      "value": 284.6,
+      "low": 229.9,
+      "high": 339.3
+     },
+     "purchases": {
+      "value": 20.3,
+      "low": 4.6,
+      "high": 35.9
+     }
+    }
+   },
+   {
+    "percent": 3,
+    "likely": {
+     "share": 0.00273,
+     "reached": 1061,
+     "visits": {
+      "value": 135.1,
+      "low": 67.1,
+      "high": 203.1
+     },
+     "purchases": {
+      "value": 123.4,
+      "low": 72.7,
+      "high": 174.0
+     }
+    },
+    "corrected": {
+     "share": 0.00164,
+     "reached": 1061,
+     "visits": {
+      "value": 417.4,
+      "low": 351.5,
+      "high": 483.3
+     },
+     "purchases": {
+      "value": 31.3,
+      "low": 13.7,
+      "high": 48.9
+     }
+    }
+   },
+   {
+    "percent": 4,
+    "likely": {
+     "share": 0.0039,
+     "reached": 1415,
+     "visits": {
+      "value": 271.2,
+      "low": 188.2,
+      "high": 354.2
+     },
+     "purchases": {
+      "value": 157.4,
+      "low": 101.6,
+      "high": 213.1
+     }
+    },
+    "corrected": {
+     "share": 0.00225,
+     "reached": 1415,
+     "visits": {
+      "value": 513.4,
+      "low": 436.3,
+      "high": 590.6
+     },
+     "purchases": {
+      "value": 45.3,
+      "low": 25.2,
+      "high": 65.3
+     }
+    }
+   },
+   {
+    "percent": 5,
+    "likely": {
+     "share": 0.00519,
+     "reached": 1768,
+     "visits": {
+      "value": 386.4,
+      "low": 290.2,
+      "high": 482.5
+     },
+     "purchases": {
+      "value": 198.5,
+      "low": 138.4,
+      "high": 258.6
+     }
+    },
+    "corrected": {
+     "share": 0.00287,
+     "reached": 1768,
+     "visits": {
+      "value": 611.5,
+      "low": 524.9,
+      "high": 698.1
+     },
+     "purchases": {
+      "value": 53.9,
+      "low": 31.5,
+      "high": 76.3
+     }
+    }
+   },
+   {
+    "percent": 6,
+    "likely": {
+     "share": 0.00649,
+     "reached": 2122,
+     "visits": {
+      "value": 482.3,
+      "low": 374.0,
+      "high": 590.5
+     },
+     "purchases": {
+      "value": 235.4,
+      "low": 172.2,
+      "high": 298.5
+     }
+    },
+    "corrected": {
+     "share": 0.00352,
+     "reached": 2122,
+     "visits": {
+      "value": 759.0,
+      "low": 664.2,
+      "high": 853.8
+     },
+     "purchases": {
+      "value": 61.4,
+      "low": 35.9,
+      "high": 87.0
+     }
+    }
+   },
+   {
+    "percent": 7,
+    "likely": {
+     "share": 0.0079,
+     "reached": 2475,
+     "visits": {
+      "value": 599.6,
+      "low": 479.1,
+      "high": 720.2
+     },
+     "purchases": {
+      "value": 279.9,
+      "low": 214.3,
+      "high": 345.6
+     }
+    },
+    "corrected": {
+     "share": 0.00417,
+     "reached": 2475,
+     "visits": {
+      "value": 888.8,
+      "low": 787.4,
+      "high": 990.2
+     },
+     "purchases": {
+      "value": 70.2,
+      "low": 43.2,
+      "high": 97.3
+     }
+    }
+   },
+   {
+    "percent": 8,
+    "likely": {
+     "share": 0.00934,
+     "reached": 2829,
+     "visits": {
+      "value": 702.4,
+      "low": 570.7,
+      "high": 834.1
+     },
+     "purchases": {
+      "value": 289.8,
+      "low": 220.9,
+      "high": 358.6
+     }
+    },
+    "corrected": {
+     "share": 0.00485,
+     "reached": 2829,
+     "visits": {
+      "value": 994.1,
+      "low": 885.9,
+      "high": 1102.3
+     },
+     "purchases": {
+      "value": 88.8,
+      "low": 60.6,
+      "high": 117.0
+     }
+    }
+   },
+   {
+    "percent": 9,
+    "likely": {
+     "share": 0.0108,
+     "reached": 3183,
+     "visits": {
+      "value": 757.7,
+      "low": 615.6,
+      "high": 899.7
+     },
+     "purchases": {
+      "value": 308.0,
+      "low": 236.7,
+      "high": 379.2
+     }
+    },
+    "corrected": {
+     "share": 0.00556,
+     "reached": 3183,
+     "visits": {
+      "value": 1112.2,
+      "low": 997.8,
+      "high": 1226.6
+     },
+     "purchases": {
+      "value": 105.5,
+      "low": 75.6,
+      "high": 135.4
+     }
+    }
+   },
+   {
+    "percent": 10,
+    "likely": {
+     "share": 0.0123,
+     "reached": 3536,
+     "visits": {
+      "value": 841.4,
+      "low": 688.9,
+      "high": 993.9
+     },
+     "purchases": {
+      "value": 336.6,
+      "low": 262.9,
+      "high": 410.3
+     }
+    },
+    "corrected": {
+     "share": 0.0063,
+     "reached": 3536,
+     "visits": {
+      "value": 1252.8,
+      "low": 1131.9,
+      "high": 1373.6
+     },
+     "purchases": {
+      "value": 123.6,
+      "low": 92.6,
+      "high": 154.6
+     }
+    }
+   },
+   {
+    "percent": 11,
+    "likely": {
+     "share": 0.01387,
+     "reached": 3890,
+     "visits": {
+      "value": 925.8,
+      "low": 763.3,
+      "high": 1088.3
+     },
+     "purchases": {
+      "value": 360.8,
+      "low": 284.7,
+      "high": 436.9
+     }
+    },
+    "corrected": {
+     "share": 0.00705,
+     "reached": 3890,
+     "visits": {
+      "value": 1351.9,
+      "low": 1224.6,
+      "high": 1479.2
+     },
+     "purchases": {
+      "value": 129.2,
+      "low": 95.2,
+      "high": 163.1
+     }
+    }
+   },
+   {
+    "percent": 12,
+    "likely": {
+     "share": 0.0155,
+     "reached": 4243,
+     "visits": {
+      "value": 1068.4,
+      "low": 895.8,
+      "high": 1241.0
+     },
+     "purchases": {
+      "value": 388.2,
+      "low": 310.1,
+      "high": 466.2
+     }
+    },
+    "corrected": {
+     "share": 0.00779,
+     "reached": 4243,
+     "visits": {
+      "value": 1452.6,
+      "low": 1320.1,
+      "high": 1585.1
+     },
+     "purchases": {
+      "value": 145.2,
+      "low": 109.2,
+      "high": 181.1
+     }
+    }
+   },
+   {
+    "percent": 13,
+    "likely": {
+     "share": 0.01717,
+     "reached": 4597,
+     "visits": {
+      "value": 1147.0,
+      "low": 965.6,
+      "high": 1328.4
+     },
+     "purchases": {
+      "value": 407.2,
+      "low": 327.3,
+      "high": 487.2
+     }
+    },
+    "corrected": {
+     "share": 0.00857,
+     "reached": 4597,
+     "visits": {
+      "value": 1581.9,
+      "low": 1443.8,
+      "high": 1720.0
+     },
+     "purchases": {
+      "value": 162.2,
+      "low": 124.3,
+      "high": 200.2
+     }
+    }
+   },
+   {
+    "percent": 14,
+    "likely": {
+     "share": 0.01886,
+     "reached": 4950,
+     "visits": {
+      "value": 1268.5,
+      "low": 1077.7,
+      "high": 1459.2
+     },
+     "purchases": {
+      "value": 409.1,
+      "low": 326.6,
+      "high": 491.5
+     }
+    },
+    "corrected": {
+     "share": 0.00937,
+     "reached": 4951,
+     "visits": {
+      "value": 1675.0,
+      "low": 1531.5,
+      "high": 1818.6
+     },
+     "purchases": {
+      "value": 179.3,
+      "low": 139.5,
+      "high": 219.1
+     }
+    }
+   },
+   {
+    "percent": 15,
+    "likely": {
+     "share": 0.02062,
+     "reached": 5304,
+     "visits": {
+      "value": 1357.8,
+      "low": 1158.3,
+      "high": 1557.4
+     },
+     "purchases": {
+      "value": 423.5,
+      "low": 339.2,
+      "high": 507.7
+     }
+    },
+    "corrected": {
+     "share": 0.01018,
+     "reached": 5304,
+     "visits": {
+      "value": 1821.6,
+      "low": 1673.3,
+      "high": 1969.9
+     },
+     "purchases": {
+      "value": 198.3,
+      "low": 156.8,
+      "high": 239.9
+     }
+    }
+   },
+   {
+    "percent": 16,
+    "likely": {
+     "share": 0.02246,
+     "reached": 5658,
+     "visits": {
+      "value": 1491.7,
+      "low": 1282.9,
+      "high": 1700.4
+     },
+     "purchases": {
+      "value": 446.0,
+      "low": 360.2,
+      "high": 531.8
+     }
+    },
+    "corrected": {
+     "share": 0.011,
+     "reached": 5658,
+     "visits": {
+      "value": 1911.4,
+      "low": 1758.7,
+      "high": 2064.0
+     },
+     "purchases": {
+      "value": 222.2,
+      "low": 179.2,
+      "high": 265.1
+     }
+    }
+   },
+   {
+    "percent": 17,
+    "likely": {
+     "share": 0.02428,
+     "reached": 6011,
+     "visits": {
+      "value": 1677.9,
+      "low": 1460.7,
+      "high": 1895.1
+     },
+     "purchases": {
+      "value": 469.7,
+      "low": 381.9,
+      "high": 557.5
+     }
+    },
+    "corrected": {
+     "share": 0.01183,
+     "reached": 6011,
+     "visits": {
+      "value": 2035.5,
+      "low": 1878.2,
+      "high": 2192.7
+     },
+     "purchases": {
+      "value": 248.4,
+      "low": 203.9,
+      "high": 293.0
+     }
+    }
+   },
+   {
+    "percent": 18,
+    "likely": {
+     "share": 0.02605,
+     "reached": 6365,
+     "visits": {
+      "value": 1785.6,
+      "low": 1560.3,
+      "high": 2010.9
+     },
+     "purchases": {
+      "value": 497.8,
+      "low": 408.8,
+      "high": 586.8
+     }
+    },
+    "corrected": {
+     "share": 0.01265,
+     "reached": 6365,
+     "visits": {
+      "value": 2140.5,
+      "low": 1978.9,
+      "high": 2302.2
+     },
+     "purchases": {
+      "value": 261.4,
+      "low": 215.1,
+      "high": 307.7
+     }
+    }
+   },
+   {
+    "percent": 19,
+    "likely": {
+     "share": 0.02794,
+     "reached": 6718,
+     "visits": {
+      "value": 1946.4,
+      "low": 1713.1,
+      "high": 2179.7
+     },
+     "purchases": {
+      "value": 529.1,
+      "low": 438.9,
+      "high": 619.4
+     }
+    },
+    "corrected": {
+     "share": 0.01349,
+     "reached": 6719,
+     "visits": {
+      "value": 2246.1,
+      "low": 2080.7,
+      "high": 2411.6
+     },
+     "purchases": {
+      "value": 282.9,
+      "low": 235.2,
+      "high": 330.7
+     }
+    }
+   },
+   {
+    "percent": 20,
+    "likely": {
+     "share": 0.02993,
+     "reached": 7072,
+     "visits": {
+      "value": 2065.7,
+      "low": 1824.0,
+      "high": 2307.4
+     },
+     "purchases": {
+      "value": 532.1,
+      "low": 440.2,
+      "high": 624.0
+     }
+    },
+    "corrected": {
+     "share": 0.01433,
+     "reached": 7072,
+     "visits": {
+      "value": 2312.9,
+      "low": 2143.3,
+      "high": 2482.4
+     },
+     "purchases": {
+      "value": 301.7,
+      "low": 251.7,
+      "high": 351.7
+     }
+    }
+   },
+   {
+    "percent": 21,
+    "likely": {
+     "share": 0.03189,
+     "reached": 7426,
+     "visits": {
+      "value": 2141.1,
+      "low": 1891.7,
+      "high": 2390.5
+     },
+     "purchases": {
+      "value": 540.7,
+      "low": 447.3,
+      "high": 634.1
+     }
+    },
+    "corrected": {
+     "share": 0.0152,
+     "reached": 7425,
+     "visits": {
+      "value": 2410.1,
+      "low": 2236.5,
+      "high": 2583.7
+     },
+     "purchases": {
+      "value": 318.8,
+      "low": 266.5,
+      "high": 371.0
+     }
+    }
+   },
+   {
+    "percent": 22,
+    "likely": {
+     "share": 0.03391,
+     "reached": 7779,
+     "visits": {
+      "value": 2237.8,
+      "low": 1980.7,
+      "high": 2494.8
+     },
+     "purchases": {
+      "value": 557.2,
+      "low": 462.7,
+      "high": 651.6
+     }
+    },
+    "corrected": {
+     "share": 0.01608,
+     "reached": 7779,
+     "visits": {
+      "value": 2505.6,
+      "low": 2328.0,
+      "high": 2683.3
+     },
+     "purchases": {
+      "value": 337.1,
+      "low": 283.2,
+      "high": 391.0
+     }
+    }
+   },
+   {
+    "percent": 23,
+    "likely": {
+     "share": 0.03592,
+     "reached": 8133,
+     "visits": {
+      "value": 2327.4,
+      "low": 2063.2,
+      "high": 2591.7
+     },
+     "purchases": {
+      "value": 582.0,
+      "low": 486.6,
+      "high": 677.3
+     }
+    },
+    "corrected": {
+     "share": 0.01697,
+     "reached": 8133,
+     "visits": {
+      "value": 2583.8,
+      "low": 2402.3,
+      "high": 2765.2
+     },
+     "purchases": {
+      "value": 342.8,
+      "low": 286.1,
+      "high": 399.5
+     }
+    }
+   },
+   {
+    "percent": 24,
+    "likely": {
+     "share": 0.03799,
+     "reached": 8486,
+     "visits": {
+      "value": 2478.3,
+      "low": 2206.9,
+      "high": 2749.6
+     },
+     "purchases": {
+      "value": 590.7,
+      "low": 493.9,
+      "high": 687.5
+     }
+    },
+    "corrected": {
+     "share": 0.01789,
+     "reached": 8486,
+     "visits": {
+      "value": 2675.1,
+      "low": 2489.9,
+      "high": 2860.2
+     },
+     "purchases": {
+      "value": 355.3,
+      "low": 296.1,
+      "high": 414.5
+     }
+    }
+   },
+   {
+    "percent": 25,
+    "likely": {
+     "share": 0.04022,
+     "reached": 8840,
+     "visits": {
+      "value": 2561.7,
+      "low": 2283.4,
+      "high": 2840.0
+     },
+     "purchases": {
+      "value": 599.7,
+      "low": 501.9,
+      "high": 697.5
+     }
+    },
+    "corrected": {
+     "share": 0.01885,
+     "reached": 8840,
+     "visits": {
+      "value": 2744.0,
+      "low": 2555.3,
+      "high": 2932.7
+     },
+     "purchases": {
+      "value": 376.2,
+      "low": 315.5,
+      "high": 436.9
+     }
+    }
+   },
+   {
+    "percent": 26,
+    "likely": {
+     "share": 0.04241,
+     "reached": 9194,
+     "visits": {
+      "value": 2684.3,
+      "low": 2399.6,
+      "high": 2969.0
+     },
+     "purchases": {
+      "value": 607.2,
+      "low": 508.3,
+      "high": 706.0
+     }
+    },
+    "corrected": {
+     "share": 0.01984,
+     "reached": 9194,
+     "visits": {
+      "value": 2839.6,
+      "low": 2647.5,
+      "high": 3031.7
+     },
+     "purchases": {
+      "value": 389.5,
+      "low": 327.2,
+      "high": 451.8
+     }
+    }
+   },
+   {
+    "percent": 27,
+    "likely": {
+     "share": 0.04466,
+     "reached": 9547,
+     "visits": {
+      "value": 2812.3,
+      "low": 2521.1,
+      "high": 3103.5
+     },
+     "purchases": {
+      "value": 629.7,
+      "low": 530.0,
+      "high": 729.4
+     }
+    },
+    "corrected": {
+     "share": 0.02085,
+     "reached": 9547,
+     "visits": {
+      "value": 2953.7,
+      "low": 2757.9,
+      "high": 3149.5
+     },
+     "purchases": {
+      "value": 413.6,
+      "low": 349.6,
+      "high": 477.5
+     }
+    }
+   },
+   {
+    "percent": 28,
+    "likely": {
+     "share": 0.04698,
+     "reached": 9901,
+     "visits": {
+      "value": 2963.3,
+      "low": 2665.9,
+      "high": 3260.8
+     },
+     "purchases": {
+      "value": 636.9,
+      "low": 536.0,
+      "high": 737.8
+     }
+    },
+    "corrected": {
+     "share": 0.0219,
+     "reached": 9901,
+     "visits": {
+      "value": 3042.4,
+      "low": 2842.8,
+      "high": 3242.0
+     },
+     "purchases": {
+      "value": 426.7,
+      "low": 360.9,
+      "high": 492.5
+     }
+    }
+   },
+   {
+    "percent": 29,
+    "likely": {
+     "share": 0.04913,
+     "reached": 10254,
+     "visits": {
+      "value": 3099.1,
+      "low": 2796.2,
+      "high": 3402.0
+     },
+     "purchases": {
+      "value": 653.2,
+      "low": 551.5,
+      "high": 754.8
+     }
+    },
+    "corrected": {
+     "share": 0.02303,
+     "reached": 10254,
+     "visits": {
+      "value": 3170.9,
+      "low": 2967.4,
+      "high": 3374.3
+     },
+     "purchases": {
+      "value": 452.0,
+      "low": 384.4,
+      "high": 519.7
+     }
+    }
+   },
+   {
+    "percent": 30,
+    "likely": {
+     "share": 0.05153,
+     "reached": 10608,
+     "visits": {
+      "value": 3196.7,
+      "low": 2887.6,
+      "high": 3505.9
+     },
+     "purchases": {
+      "value": 669.0,
+      "low": 566.7,
+      "high": 771.3
+     }
+    },
+    "corrected": {
+     "share": 0.02425,
+     "reached": 10608,
+     "visits": {
+      "value": 3246.5,
+      "low": 3038.8,
+      "high": 3454.1
+     },
+     "purchases": {
+      "value": 461.6,
+      "low": 392.2,
+      "high": 530.9
+     }
+    }
+   },
+   {
+    "percent": 31,
+    "likely": {
+     "share": 0.05389,
+     "reached": 10962,
+     "visits": {
+      "value": 3296.5,
+      "low": 2981.7,
+      "high": 3611.3
+     },
+     "purchases": {
+      "value": 677.6,
+      "low": 574.5,
+      "high": 780.8
+     }
+    },
+    "corrected": {
+     "share": 0.02547,
+     "reached": 10962,
+     "visits": {
+      "value": 3337.8,
+      "low": 3126.3,
+      "high": 3549.4
+     },
+     "purchases": {
+      "value": 469.4,
+      "low": 398.1,
+      "high": 540.6
+     }
+    }
+   },
+   {
+    "percent": 32,
+    "likely": {
+     "share": 0.05635,
+     "reached": 11315,
+     "visits": {
+      "value": 3409.6,
+      "low": 3088.8,
+      "high": 3730.4
+     },
+     "purchases": {
+      "value": 703.2,
+      "low": 599.5,
+      "high": 806.9
+     }
+    },
+    "corrected": {
+     "share": 0.02679,
+     "reached": 11315,
+     "visits": {
+      "value": 3439.2,
+      "low": 3223.3,
+      "high": 3655.1
+     },
+     "purchases": {
+      "value": 482.5,
+      "low": 409.7,
+      "high": 555.2
+     }
+    }
+   },
+   {
+    "percent": 33,
+    "likely": {
+     "share": 0.05885,
+     "reached": 11669,
+     "visits": {
+      "value": 3504.8,
+      "low": 3178.4,
+      "high": 3831.3
+     },
+     "purchases": {
+      "value": 716.5,
+      "low": 612.2,
+      "high": 820.9
+     }
+    },
+    "corrected": {
+     "share": 0.02817,
+     "reached": 11669,
+     "visits": {
+      "value": 3518.6,
+      "low": 3298.3,
+      "high": 3738.9
+     },
+     "purchases": {
+      "value": 494.0,
+      "low": 419.5,
+      "high": 568.5
+     }
+    }
+   },
+   {
+    "percent": 34,
+    "likely": {
+     "share": 0.06135,
+     "reached": 12022,
+     "visits": {
+      "value": 3610.2,
+      "low": 3278.4,
+      "high": 3942.1
+     },
+     "purchases": {
+      "value": 719.0,
+      "low": 613.8,
+      "high": 824.2
+     }
+    },
+    "corrected": {
+     "share": 0.02957,
+     "reached": 12022,
+     "visits": {
+      "value": 3617.9,
+      "low": 3393.8,
+      "high": 3842.0
+     },
+     "purchases": {
+      "value": 519.9,
+      "low": 444.2,
+      "high": 595.7
+     }
+    }
+   },
+   {
+    "percent": 35,
+    "likely": {
+     "share": 0.06387,
+     "reached": 12376,
+     "visits": {
+      "value": 3737.4,
+      "low": 3400.4,
+      "high": 4074.3
+     },
+     "purchases": {
+      "value": 717.5,
+      "low": 611.4,
+      "high": 823.7
+     }
+    },
+    "corrected": {
+     "share": 0.03106,
+     "reached": 12376,
+     "visits": {
+      "value": 3726.8,
+      "low": 3498.4,
+      "high": 3955.2
+     },
+     "purchases": {
+      "value": 531.8,
+      "low": 454.6,
+      "high": 609.0
+     }
+    }
+   },
+   {
+    "percent": 36,
+    "likely": {
+     "share": 0.06654,
+     "reached": 12730,
+     "visits": {
+      "value": 3844.5,
+      "low": 3502.5,
+      "high": 4186.5
+     },
+     "purchases": {
+      "value": 727.7,
+      "low": 620.9,
+      "high": 834.4
+     }
+    },
+    "corrected": {
+     "share": 0.03262,
+     "reached": 12730,
+     "visits": {
+      "value": 3803.6,
+      "low": 3570.4,
+      "high": 4036.8
+     },
+     "purchases": {
+      "value": 554.1,
+      "low": 475.8,
+      "high": 632.4
+     }
+    }
+   },
+   {
+    "percent": 37,
+    "likely": {
+     "share": 0.06915,
+     "reached": 13083,
+     "visits": {
+      "value": 3936.3,
+      "low": 3589.3,
+      "high": 4283.3
+     },
+     "purchases": {
+      "value": 735.4,
+      "low": 628.0,
+      "high": 842.8
+     }
+    },
+    "corrected": {
+     "share": 0.03421,
+     "reached": 13083,
+     "visits": {
+      "value": 3898.7,
+      "low": 3660.9,
+      "high": 4136.4
+     },
+     "purchases": {
+      "value": 569.3,
+      "low": 489.5,
+      "high": 649.1
+     }
+    }
+   },
+   {
+    "percent": 38,
+    "likely": {
+     "share": 0.07175,
+     "reached": 13437,
+     "visits": {
+      "value": 4024.1,
+      "low": 3672.6,
+      "high": 4375.5
+     },
+     "purchases": {
+      "value": 735.4,
+      "low": 627.1,
+      "high": 843.7
+     }
+    },
+    "corrected": {
+     "share": 0.03592,
+     "reached": 13437,
+     "visits": {
+      "value": 3982.8,
+      "low": 3740.4,
+      "high": 4225.3
+     },
+     "purchases": {
+      "value": 580.0,
+      "low": 498.7,
+      "high": 661.3
+     }
+    }
+   },
+   {
+    "percent": 39,
+    "likely": {
+     "share": 0.07438,
+     "reached": 13790,
+     "visits": {
+      "value": 4134.7,
+      "low": 3778.9,
+      "high": 4490.6
+     },
+     "purchases": {
+      "value": 737.0,
+      "low": 628.0,
+      "high": 846.0
+     }
+    },
+    "corrected": {
+     "share": 0.03757,
+     "reached": 13790,
+     "visits": {
+      "value": 4100.9,
+      "low": 3854.3,
+      "high": 4347.5
+     },
+     "purchases": {
+      "value": 588.5,
+      "low": 505.8,
+      "high": 671.3
+     }
+    }
+   },
+   {
+    "percent": 40,
+    "likely": {
+     "share": 0.077,
+     "reached": 14144,
+     "visits": {
+      "value": 4198.7,
+      "low": 3838.6,
+      "high": 4558.8
+     },
+     "purchases": {
+      "value": 733.3,
+      "low": 623.5,
+      "high": 843.1
+     }
+    },
+    "corrected": {
+     "share": 0.03932,
+     "reached": 14144,
+     "visits": {
+      "value": 4242.0,
+      "low": 3991.3,
+      "high": 4492.7
+     },
+     "purchases": {
+      "value": 604.3,
+      "low": 520.2,
+      "high": 688.4
+     }
+    }
+   },
+   {
+    "percent": 41,
+    "likely": {
+     "share": 0.07963,
+     "reached": 14497,
+     "visits": {
+      "value": 4284.7,
+      "low": 3920.6,
+      "high": 4648.9
+     },
+     "purchases": {
+      "value": 744.6,
+      "low": 634.2,
+      "high": 854.9
+     }
+    },
+    "corrected": {
+     "share": 0.04107,
+     "reached": 14497,
+     "visits": {
+      "value": 4313.8,
+      "low": 4058.7,
+      "high": 4568.9
+     },
+     "purchases": {
+      "value": 624.4,
+      "low": 539.4,
+      "high": 709.5
+     }
+    }
+   },
+   {
+    "percent": 42,
+    "likely": {
+     "share": 0.08225,
+     "reached": 14851,
+     "visits": {
+      "value": 4417.1,
+      "low": 4049.4,
+      "high": 4784.8
+     },
+     "purchases": {
+      "value": 740.2,
+      "low": 629.0,
+      "high": 851.4
+     }
+    },
+    "corrected": {
+     "share": 0.04294,
+     "reached": 14851,
+     "visits": {
+      "value": 4400.7,
+      "low": 4141.4,
+      "high": 4660.0
+     },
+     "purchases": {
+      "value": 637.4,
+      "low": 551.0,
+      "high": 723.7
+     }
+    }
+   },
+   {
+    "percent": 43,
+    "likely": {
+     "share": 0.08498,
+     "reached": 15205,
+     "visits": {
+      "value": 4519.2,
+      "low": 4147.8,
+      "high": 4890.6
+     },
+     "purchases": {
+      "value": 756.4,
+      "low": 644.9,
+      "high": 867.9
+     }
+    },
+    "corrected": {
+     "share": 0.04486,
+     "reached": 15205,
+     "visits": {
+      "value": 4469.4,
+      "low": 4205.6,
+      "high": 4733.1
+     },
+     "purchases": {
+      "value": 654.5,
+      "low": 567.0,
+      "high": 742.0
+     }
+    }
+   },
+   {
+    "percent": 44,
+    "likely": {
+     "share": 0.08785,
+     "reached": 15558,
+     "visits": {
+      "value": 4636.9,
+      "low": 4262.2,
+      "high": 5011.6
+     },
+     "purchases": {
+      "value": 763.3,
+      "low": 651.3,
+      "high": 875.3
+     }
+    },
+    "corrected": {
+     "share": 0.04676,
+     "reached": 15558,
+     "visits": {
+      "value": 4544.6,
+      "low": 4277.0,
+      "high": 4812.3
+     },
+     "purchases": {
+      "value": 664.1,
+      "low": 575.4,
+      "high": 752.8
+     }
+    }
+   },
+   {
+    "percent": 45,
+    "likely": {
+     "share": 0.09066,
+     "reached": 15912,
+     "visits": {
+      "value": 4729.2,
+      "low": 4351.3,
+      "high": 5107.2
+     },
+     "purchases": {
+      "value": 769.0,
+      "low": 656.6,
+      "high": 881.5
+     }
+    },
+    "corrected": {
+     "share": 0.0488,
+     "reached": 15912,
+     "visits": {
+      "value": 4599.9,
+      "low": 4327.7,
+      "high": 4872.0
+     },
+     "purchases": {
+      "value": 667.0,
+      "low": 576.8,
+      "high": 757.2
+     }
+    }
+   },
+   {
+    "percent": 46,
+    "likely": {
+     "share": 0.09345,
+     "reached": 16266,
+     "visits": {
+      "value": 4811.6,
+      "low": 4430.5,
+      "high": 5192.8
+     },
+     "purchases": {
+      "value": 768.0,
+      "low": 655.0,
+      "high": 881.0
+     }
+    },
+    "corrected": {
+     "share": 0.05075,
+     "reached": 16265,
+     "visits": {
+      "value": 4665.0,
+      "low": 4389.0,
+      "high": 4941.0
+     },
+     "purchases": {
+      "value": 671.5,
+      "low": 580.0,
+      "high": 762.9
+     }
+    }
+   },
+   {
+    "percent": 47,
+    "likely": {
+     "share": 0.09648,
+     "reached": 16619,
+     "visits": {
+      "value": 4901.9,
+      "low": 4517.6,
+      "high": 5286.2
+     },
+     "purchases": {
+      "value": 775.5,
+      "low": 662.0,
+      "high": 889.0
+     }
+    },
+    "corrected": {
+     "share": 0.05305,
+     "reached": 16619,
+     "visits": {
+      "value": 4745.6,
+      "low": 4465.0,
+      "high": 5026.1
+     },
+     "purchases": {
+      "value": 680.9,
+      "low": 588.3,
+      "high": 773.6
+     }
+    }
+   },
+   {
+    "percent": 48,
+    "likely": {
+     "share": 0.09937,
+     "reached": 16973,
+     "visits": {
+      "value": 5004.2,
+      "low": 4617.1,
+      "high": 5391.4
+     },
+     "purchases": {
+      "value": 784.9,
+      "low": 671.1,
+      "high": 898.7
+     }
+    },
+    "corrected": {
+     "share": 0.05518,
+     "reached": 16973,
+     "visits": {
+      "value": 4827.9,
+      "low": 4543.5,
+      "high": 5112.3
+     },
+     "purchases": {
+      "value": 697.6,
+      "low": 603.8,
+      "high": 791.4
+     }
+    }
+   },
+   {
+    "percent": 49,
+    "likely": {
+     "share": 0.10245,
+     "reached": 17326,
+     "visits": {
+      "value": 5120.5,
+      "low": 4730.6,
+      "high": 5510.5
+     },
+     "purchases": {
+      "value": 792.5,
+      "low": 678.4,
+      "high": 906.7
+     }
+    },
+    "corrected": {
+     "share": 0.0575,
+     "reached": 17326,
+     "visits": {
+      "value": 4904.3,
+      "low": 4615.9,
+      "high": 5192.7
+     },
+     "purchases": {
+      "value": 703.1,
+      "low": 608.1,
+      "high": 798.1
+     }
+    }
+   },
+   {
+    "percent": 50,
+    "likely": {
+     "share": 0.10552,
+     "reached": 17680,
+     "visits": {
+      "value": 5212.9,
+      "low": 4820.2,
+      "high": 5605.6
+     },
+     "purchases": {
+      "value": 800.0,
+      "low": 685.5,
+      "high": 914.4
+     }
+    },
+    "corrected": {
+     "share": 0.05995,
+     "reached": 17680,
+     "visits": {
+      "value": 4941.5,
+      "low": 4648.6,
+      "high": 5234.4
+     },
+     "purchases": {
+      "value": 715.6,
+      "low": 619.7,
+      "high": 811.5
+     }
+    }
+   },
+   {
+    "percent": 51,
+    "likely": {
+     "share": 0.10887,
+     "reached": 18033,
+     "visits": {
+      "value": 5267.2,
+      "low": 4871.5,
+      "high": 5663.0
+     },
+     "purchases": {
+      "value": 804.5,
+      "low": 689.7,
+      "high": 919.4
+     }
+    },
+    "corrected": {
+     "share": 0.06236,
+     "reached": 18033,
+     "visits": {
+      "value": 5010.2,
+      "low": 4713.4,
+      "high": 5307.0
+     },
+     "purchases": {
+      "value": 725.4,
+      "low": 628.6,
+      "high": 822.2
+     }
+    }
+   },
+   {
+    "percent": 52,
+    "likely": {
+     "share": 0.11227,
+     "reached": 18387,
+     "visits": {
+      "value": 5354.2,
+      "low": 4955.6,
+      "high": 5752.8
+     },
+     "purchases": {
+      "value": 815.1,
+      "low": 699.9,
+      "high": 930.3
+     }
+    },
+    "corrected": {
+     "share": 0.06488,
+     "reached": 18387,
+     "visits": {
+      "value": 5118.8,
+      "low": 4818.2,
+      "high": 5419.4
+     },
+     "purchases": {
+      "value": 722.8,
+      "low": 624.6,
+      "high": 820.9
+     }
+    }
+   },
+   {
+    "percent": 53,
+    "likely": {
+     "share": 0.11564,
+     "reached": 18741,
+     "visits": {
+      "value": 5424.5,
+      "low": 5023.3,
+      "high": 5825.6
+     },
+     "purchases": {
+      "value": 822.2,
+      "low": 706.8,
+      "high": 937.6
+     }
+    },
+    "corrected": {
+     "share": 0.06741,
+     "reached": 18741,
+     "visits": {
+      "value": 5192.3,
+      "low": 4887.7,
+      "high": 5496.8
+     },
+     "purchases": {
+      "value": 729.5,
+      "low": 630.4,
+      "high": 828.5
+     }
+    }
+   },
+   {
+    "percent": 54,
+    "likely": {
+     "share": 0.119,
+     "reached": 19094,
+     "visits": {
+      "value": 5483.7,
+      "low": 5080.1,
+      "high": 5887.3
+     },
+     "purchases": {
+      "value": 823.9,
+      "low": 708.0,
+      "high": 939.7
+     }
+    },
+    "corrected": {
+     "share": 0.07019,
+     "reached": 19094,
+     "visits": {
+      "value": 5217.7,
+      "low": 4909.1,
+      "high": 5526.3
+     },
+     "purchases": {
+      "value": 736.3,
+      "low": 636.4,
+      "high": 836.2
+     }
+    }
+   },
+   {
+    "percent": 55,
+    "likely": {
+     "share": 0.12246,
+     "reached": 19448,
+     "visits": {
+      "value": 5562.8,
+      "low": 5156.9,
+      "high": 5968.8
+     },
+     "purchases": {
+      "value": 827.5,
+      "low": 711.3,
+      "high": 943.8
+     }
+    },
+    "corrected": {
+     "share": 0.07309,
+     "reached": 19448,
+     "visits": {
+      "value": 5286.1,
+      "low": 4973.4,
+      "high": 5598.9
+     },
+     "purchases": {
+      "value": 738.8,
+      "low": 637.9,
+      "high": 839.6
+     }
+    }
+   },
+   {
+    "percent": 56,
+    "likely": {
+     "share": 0.12613,
+     "reached": 19801,
+     "visits": {
+      "value": 5634.8,
+      "low": 5226.4,
+      "high": 6043.1
+     },
+     "purchases": {
+      "value": 831.5,
+      "low": 714.9,
+      "high": 948.0
+     }
+    },
+    "corrected": {
+     "share": 0.0761,
+     "reached": 19801,
+     "visits": {
+      "value": 5350.3,
+      "low": 5033.3,
+      "high": 5667.3
+     },
+     "purchases": {
+      "value": 750.1,
+      "low": 648.5,
+      "high": 851.8
+     }
+    }
+   },
+   {
+    "percent": 57,
+    "likely": {
+     "share": 0.12988,
+     "reached": 20155,
+     "visits": {
+      "value": 5712.3,
+      "low": 5301.7,
+      "high": 6122.9
+     },
+     "purchases": {
+      "value": 839.1,
+      "low": 722.5,
+      "high": 955.8
+     }
+    },
+    "corrected": {
+     "share": 0.07925,
+     "reached": 20155,
+     "visits": {
+      "value": 5394.4,
+      "low": 5073.3,
+      "high": 5715.5
+     },
+     "purchases": {
+      "value": 736.4,
+      "low": 633.7,
+      "high": 839.1
+     }
+    }
+   },
+   {
+    "percent": 58,
+    "likely": {
+     "share": 0.13355,
+     "reached": 20509,
+     "visits": {
+      "value": 5759.0,
+      "low": 5346.2,
+      "high": 6171.8
+     },
+     "purchases": {
+      "value": 838.3,
+      "low": 721.3,
+      "high": 955.4
+     }
+    },
+    "corrected": {
+     "share": 0.08277,
+     "reached": 20509,
+     "visits": {
+      "value": 5454.1,
+      "low": 5128.4,
+      "high": 5779.8
+     },
+     "purchases": {
+      "value": 739.2,
+      "low": 635.6,
+      "high": 842.8
+     }
+    }
+   },
+   {
+    "percent": 59,
+    "likely": {
+     "share": 0.13736,
+     "reached": 20862,
+     "visits": {
+      "value": 5863.5,
+      "low": 5449.0,
+      "high": 6278.1
+     },
+     "purchases": {
+      "value": 842.1,
+      "low": 724.7,
+      "high": 959.5
+     }
+    },
+    "corrected": {
+     "share": 0.08624,
+     "reached": 20862,
+     "visits": {
+      "value": 5553.4,
+      "low": 5223.9,
+      "high": 5883.0
+     },
+     "purchases": {
+      "value": 746.3,
+      "low": 641.9,
+      "high": 850.6
+     }
+    }
+   },
+   {
+    "percent": 60,
+    "likely": {
+     "share": 0.14128,
+     "reached": 21216,
+     "visits": {
+      "value": 5896.8,
+      "low": 5480.2,
+      "high": 6313.3
+     },
+     "purchases": {
+      "value": 846.0,
+      "low": 728.3,
+      "high": 963.7
+     }
+    },
+    "corrected": {
+     "share": 0.08999,
+     "reached": 21216,
+     "visits": {
+      "value": 5612.5,
+      "low": 5278.8,
+      "high": 5946.2
+     },
+     "purchases": {
+      "value": 761.6,
+      "low": 656.5,
+      "high": 866.6
+     }
+    }
+   },
+   {
+    "percent": 61,
+    "likely": {
+     "share": 0.14524,
+     "reached": 21569,
+     "visits": {
+      "value": 5948.9,
+      "low": 5530.3,
+      "high": 6367.4
+     },
+     "purchases": {
+      "value": 855.8,
+      "low": 737.9,
+      "high": 973.7
+     }
+    },
+    "corrected": {
+     "share": 0.09361,
+     "reached": 21569,
+     "visits": {
+      "value": 5698.2,
+      "low": 5360.8,
+      "high": 6035.7
+     },
+     "purchases": {
+      "value": 776.0,
+      "low": 670.3,
+      "high": 881.7
+     }
+    }
+   },
+   {
+    "percent": 62,
+    "likely": {
+     "share": 0.14927,
+     "reached": 21923,
+     "visits": {
+      "value": 6019.6,
+      "low": 5599.4,
+      "high": 6439.9
+     },
+     "purchases": {
+      "value": 863.7,
+      "low": 745.6,
+      "high": 981.9
+     }
+    },
+    "corrected": {
+     "share": 0.09767,
+     "reached": 21923,
+     "visits": {
+      "value": 5789.3,
+      "low": 5447.6,
+      "high": 6131.0
+     },
+     "purchases": {
+      "value": 792.4,
+      "low": 686.1,
+      "high": 898.7
+     }
+    }
+   },
+   {
+    "percent": 63,
+    "likely": {
+     "share": 0.15338,
+     "reached": 22277,
+     "visits": {
+      "value": 6082.6,
+      "low": 5660.6,
+      "high": 6504.6
+     },
+     "purchases": {
+      "value": 872.8,
+      "low": 754.5,
+      "high": 991.0
+     }
+    },
+    "corrected": {
+     "share": 0.1018,
+     "reached": 22276,
+     "visits": {
+      "value": 5903.0,
+      "low": 5557.2,
+      "high": 6248.8
+     },
+     "purchases": {
+      "value": 818.7,
+      "low": 711.8,
+      "high": 925.5
+     }
+    }
+   },
+   {
+    "percent": 64,
+    "likely": {
+     "share": 0.15784,
+     "reached": 22630,
+     "visits": {
+      "value": 6138.6,
+      "low": 5714.8,
+      "high": 6562.4
+     },
+     "purchases": {
+      "value": 876.7,
+      "low": 758.3,
+      "high": 995.1
+     }
+    },
+    "corrected": {
+     "share": 0.10641,
+     "reached": 22630,
+     "visits": {
+      "value": 5963.3,
+      "low": 5612.8,
+      "high": 6313.8
+     },
+     "purchases": {
+      "value": 828.1,
+      "low": 720.6,
+      "high": 935.5
+     }
+    }
+   },
+   {
+    "percent": 65,
+    "likely": {
+     "share": 0.1623,
+     "reached": 22984,
+     "visits": {
+      "value": 6178.1,
+      "low": 5752.7,
+      "high": 6603.6
+     },
+     "purchases": {
+      "value": 885.2,
+      "low": 766.6,
+      "high": 1003.7
+     }
+    },
+    "corrected": {
+     "share": 0.11074,
+     "reached": 22984,
+     "visits": {
+      "value": 6025.6,
+      "low": 5671.2,
+      "high": 6380.0
+     },
+     "purchases": {
+      "value": 835.1,
+      "low": 727.1,
+      "high": 943.2
+     }
+    }
+   },
+   {
+    "percent": 66,
+    "likely": {
+     "share": 0.16687,
+     "reached": 23337,
+     "visits": {
+      "value": 6245.3,
+      "low": 5818.4,
+      "high": 6672.2
+     },
+     "purchases": {
+      "value": 890.5,
+      "low": 771.8,
+      "high": 1009.2
+     }
+    },
+    "corrected": {
+     "share": 0.11556,
+     "reached": 23337,
+     "visits": {
+      "value": 6081.2,
+      "low": 5722.8,
+      "high": 6439.5
+     },
+     "purchases": {
+      "value": 840.9,
+      "low": 732.2,
+      "high": 949.6
+     }
+    }
+   },
+   {
+    "percent": 67,
+    "likely": {
+     "share": 0.1721,
+     "reached": 23691,
+     "visits": {
+      "value": 6295.2,
+      "low": 5866.7,
+      "high": 6723.7
+     },
+     "purchases": {
+      "value": 892.0,
+      "low": 773.0,
+      "high": 1010.9
+     }
+    },
+    "corrected": {
+     "share": 0.1195,
+     "reached": 23691,
+     "visits": {
+      "value": 6130.3,
+      "low": 5769.1,
+      "high": 6491.5
+     },
+     "purchases": {
+      "value": 840.2,
+      "low": 730.9,
+      "high": 949.6
+     }
+    }
+   },
+   {
+    "percent": 68,
+    "likely": {
+     "share": 0.17733,
+     "reached": 24045,
+     "visits": {
+      "value": 6357.5,
+      "low": 5927.6,
+      "high": 6787.3
+     },
+     "purchases": {
+      "value": 896.1,
+      "low": 777.1,
+      "high": 1015.1
+     }
+    },
+    "corrected": {
+     "share": 0.12299,
+     "reached": 24044,
+     "visits": {
+      "value": 6164.7,
+      "low": 5801.2,
+      "high": 6528.2
+     },
+     "purchases": {
+      "value": 841.9,
+      "low": 732.1,
+      "high": 951.8
+     }
+    }
+   },
+   {
+    "percent": 69,
+    "likely": {
+     "share": 0.1827,
+     "reached": 24398,
+     "visits": {
+      "value": 6431.4,
+      "low": 6000.2,
+      "high": 6862.6
+     },
+     "purchases": {
+      "value": 899.4,
+      "low": 780.1,
+      "high": 1018.6
+     }
+    },
+    "corrected": {
+     "share": 0.12605,
+     "reached": 24398,
+     "visits": {
+      "value": 6158.5,
+      "low": 5793.1,
+      "high": 6523.9
+     },
+     "purchases": {
+      "value": 839.5,
+      "low": 729.3,
+      "high": 949.7
+     }
+    }
+   },
+   {
+    "percent": 70,
+    "likely": {
+     "share": 0.18831,
+     "reached": 24752,
+     "visits": {
+      "value": 6514.0,
+      "low": 6081.6,
+      "high": 6946.3
+     },
+     "purchases": {
+      "value": 909.6,
+      "low": 790.3,
+      "high": 1028.9
+     }
+    },
+    "corrected": {
+     "share": 0.13039,
+     "reached": 24752,
+     "visits": {
+      "value": 6203.4,
+      "low": 5835.5,
+      "high": 6571.4
+     },
+     "purchases": {
+      "value": 838.3,
+      "low": 727.4,
+      "high": 949.1
+     }
+    }
+   },
+   {
+    "percent": 71,
+    "likely": {
+     "share": 0.1946,
+     "reached": 25105,
+     "visits": {
+      "value": 6535.8,
+      "low": 6101.8,
+      "high": 6969.8
+     },
+     "purchases": {
+      "value": 903.6,
+      "low": 784.0,
+      "high": 1023.2
+     }
+    },
+    "corrected": {
+     "share": 0.13723,
+     "reached": 25105,
+     "visits": {
+      "value": 6287.0,
+      "low": 5914.6,
+      "high": 6659.4
+     },
+     "purchases": {
+      "value": 843.7,
+      "low": 732.1,
+      "high": 955.2
+     }
+    }
+   },
+   {
+    "percent": 72,
+    "likely": {
+     "share": 0.20123,
+     "reached": 25459,
+     "visits": {
+      "value": 6583.0,
+      "low": 6147.8,
+      "high": 7018.3
+     },
+     "purchases": {
+      "value": 904.6,
+      "low": 784.7,
+      "high": 1024.5
+     }
+    },
+    "corrected": {
+     "share": 0.14388,
+     "reached": 25459,
+     "visits": {
+      "value": 6307.3,
+      "low": 5930.8,
+      "high": 6683.7
+     },
+     "purchases": {
+      "value": 861.3,
+      "low": 749.3,
+      "high": 973.3
+     }
+    }
+   },
+   {
+    "percent": 73,
+    "likely": {
+     "share": 0.20905,
+     "reached": 25813,
+     "visits": {
+      "value": 6649.6,
+      "low": 6212.8,
+      "high": 7086.3
+     },
+     "purchases": {
+      "value": 908.7,
+      "low": 788.6,
+      "high": 1028.7
+     }
+    },
+    "corrected": {
+     "share": 0.14956,
+     "reached": 25813,
+     "visits": {
+      "value": 6370.5,
+      "low": 5991.1,
+      "high": 6749.9
+     },
+     "purchases": {
+      "value": 870.7,
+      "low": 758.3,
+      "high": 983.0
+     }
+    }
+   },
+   {
+    "percent": 74,
+    "likely": {
+     "share": 0.21758,
+     "reached": 26166,
+     "visits": {
+      "value": 6686.5,
+      "low": 6248.3,
+      "high": 7124.8
+     },
+     "purchases": {
+      "value": 908.4,
+      "low": 788.1,
+      "high": 1028.7
+     }
+    },
+    "corrected": {
+     "share": 0.15677,
+     "reached": 26166,
+     "visits": {
+      "value": 6446.0,
+      "low": 6063.0,
+      "high": 6828.9
+     },
+     "purchases": {
+      "value": 869.5,
+      "low": 756.5,
+      "high": 982.5
+     }
+    }
+   },
+   {
+    "percent": 75,
+    "likely": {
+     "share": 0.2264,
+     "reached": 26520,
+     "visits": {
+      "value": 6710.8,
+      "low": 6271.1,
+      "high": 7150.5
+     },
+     "purchases": {
+      "value": 912.2,
+      "low": 791.8,
+      "high": 1032.7
+     }
+    },
+    "corrected": {
+     "share": 0.16301,
+     "reached": 26520,
+     "visits": {
+      "value": 6497.3,
+      "low": 6111.3,
+      "high": 6883.3
+     },
+     "purchases": {
+      "value": 862.9,
+      "low": 749.2,
+      "high": 976.5
+     }
+    }
+   },
+   {
+    "percent": 76,
+    "likely": {
+     "share": 0.23679,
+     "reached": 26873,
+     "visits": {
+      "value": 6740.0,
+      "low": 6298.7,
+      "high": 7181.3
+     },
+     "purchases": {
+      "value": 913.2,
+      "low": 792.6,
+      "high": 1033.9
+     }
+    },
+    "corrected": {
+     "share": 0.1695,
+     "reached": 26873,
+     "visits": {
+      "value": 6515.8,
+      "low": 6126.9,
+      "high": 6904.7
+     },
+     "purchases": {
+      "value": 865.2,
+      "low": 751.2,
+      "high": 979.1
+     }
+    }
+   },
+   {
+    "percent": 77,
+    "likely": {
+     "share": 0.24649,
+     "reached": 27227,
+     "visits": {
+      "value": 6777.3,
+      "low": 6334.7,
+      "high": 7219.8
+     },
+     "purchases": {
+      "value": 915.9,
+      "low": 795.1,
+      "high": 1036.7
+     }
+    },
+    "corrected": {
+     "share": 0.17447,
+     "reached": 27227,
+     "visits": {
+      "value": 6554.9,
+      "low": 6164.1,
+      "high": 6945.6
+     },
+     "purchases": {
+      "value": 859.3,
+      "low": 745.1,
+      "high": 973.6
+     }
+    }
+   },
+   {
+    "percent": 78,
+    "likely": {
+     "share": 0.25707,
+     "reached": 27580,
+     "visits": {
+      "value": 6810.9,
+      "low": 6367.1,
+      "high": 7254.6
+     },
+     "purchases": {
+      "value": 921.6,
+      "low": 800.8,
+      "high": 1042.5
+     }
+    },
+    "corrected": {
+     "share": 0.1769,
+     "reached": 27580,
+     "visits": {
+      "value": 6562.6,
+      "low": 6171.7,
+      "high": 6953.4
+     },
+     "purchases": {
+      "value": 857.3,
+      "low": 743.0,
+      "high": 971.7
+     }
+    }
+   },
+   {
+    "percent": 79,
+    "likely": {
+     "share": 0.26766,
+     "reached": 27934,
+     "visits": {
+      "value": 6862.5,
+      "low": 6417.7,
+      "high": 7307.3
+     },
+     "purchases": {
+      "value": 922.5,
+      "low": 801.4,
+      "high": 1043.6
+     }
+    },
+    "corrected": {
+     "share": 0.17961,
+     "reached": 27934,
+     "visits": {
+      "value": 6577.9,
+      "low": 6186.8,
+      "high": 6969.0
+     },
+     "purchases": {
+      "value": 859.1,
+      "low": 744.7,
+      "high": 973.4
+     }
+    }
+   },
+   {
+    "percent": 80,
+    "likely": {
+     "share": 0.27905,
+     "reached": 28288,
+     "visits": {
+      "value": 6903.9,
+      "low": 6458.1,
+      "high": 7349.8
+     },
+     "purchases": {
+      "value": 915.3,
+      "low": 793.9,
+      "high": 1036.8
+     }
+    },
+    "corrected": {
+     "share": 0.18772,
+     "reached": 28288,
+     "visits": {
+      "value": 6635.9,
+      "low": 6242.5,
+      "high": 7029.3
+     },
+     "purchases": {
+      "value": 851.8,
+      "low": 736.8,
+      "high": 966.7
+     }
+    }
+   },
+   {
+    "percent": 81,
+    "likely": {
+     "share": 0.29116,
+     "reached": 28641,
+     "visits": {
+      "value": 6917.2,
+      "low": 6470.1,
+      "high": 7364.3
+     },
+     "purchases": {
+      "value": 918.2,
+      "low": 796.6,
+      "high": 1039.7
+     }
+    },
+    "corrected": {
+     "share": 0.19834,
+     "reached": 28641,
+     "visits": {
+      "value": 6656.6,
+      "low": 6261.1,
+      "high": 7052.0
+     },
+     "purchases": {
+      "value": 849.0,
+      "low": 733.7,
+      "high": 964.3
+     }
+    }
+   },
+   {
+    "percent": 82,
+    "likely": {
+     "share": 0.30311,
+     "reached": 28995,
+     "visits": {
+      "value": 6914.7,
+      "low": 6466.5,
+      "high": 7363.0
+     },
+     "purchases": {
+      "value": 914.5,
+      "low": 792.8,
+      "high": 1036.3
+     }
+    },
+    "corrected": {
+     "share": 0.2156,
+     "reached": 28995,
+     "visits": {
+      "value": 6685.0,
+      "low": 6282.8,
+      "high": 7087.2
+     },
+     "purchases": {
+      "value": 853.7,
+      "low": 737.8,
+      "high": 969.6
+     }
+    }
+   },
+   {
+    "percent": 83,
+    "likely": {
+     "share": 0.31419,
+     "reached": 29348,
+     "visits": {
+      "value": 6949.3,
+      "low": 6500.4,
+      "high": 7398.3
+     },
+     "purchases": {
+      "value": 913.0,
+      "low": 791.1,
+      "high": 1034.9
+     }
+    },
+    "corrected": {
+     "share": 0.23452,
+     "reached": 29348,
+     "visits": {
+      "value": 6745.0,
+      "low": 6337.8,
+      "high": 7152.3
+     },
+     "purchases": {
+      "value": 865.6,
+      "low": 749.3,
+      "high": 981.9
+     }
+    }
+   },
+   {
+    "percent": 84,
+    "likely": {
+     "share": 0.32966,
+     "reached": 29702,
+     "visits": {
+      "value": 6945.0,
+      "low": 6494.9,
+      "high": 7395.1
+     },
+     "purchases": {
+      "value": 907.4,
+      "low": 785.2,
+      "high": 1029.6
+     }
+    },
+    "corrected": {
+     "share": 0.25739,
+     "reached": 29702,
+     "visits": {
+      "value": 6801.1,
+      "low": 6388.4,
+      "high": 7213.9
+     },
+     "purchases": {
+      "value": 876.9,
+      "low": 760.2,
+      "high": 993.7
+     }
+    }
+   },
+   {
+    "percent": 85,
+    "likely": {
+     "share": 0.34258,
+     "reached": 30055,
+     "visits": {
+      "value": 6981.2,
+      "low": 6530.5,
+      "high": 7431.9
+     },
+     "purchases": {
+      "value": 911.7,
+      "low": 789.4,
+      "high": 1033.9
+     }
+    },
+    "corrected": {
+     "share": 0.30044,
+     "reached": 30056,
+     "visits": {
+      "value": 6825.8,
+      "low": 6407.4,
+      "high": 7244.2
+     },
+     "purchases": {
+      "value": 874.4,
+      "low": 756.8,
+      "high": 992.0
+     }
+    }
+   },
+   {
+    "percent": 86,
+    "likely": {
+     "share": 0.35928,
+     "reached": 30409,
+     "visits": {
+      "value": 6997.4,
+      "low": 6545.8,
+      "high": 7449.0
+     },
+     "purchases": {
+      "value": 915.2,
+      "low": 793.0,
+      "high": 1037.5
+     }
+    },
+    "corrected": {
+     "share": 0.3119,
+     "reached": 30409,
+     "visits": {
+      "value": 6849.3,
+      "low": 6428.4,
+      "high": 7270.1
+     },
+     "purchases": {
+      "value": 875.3,
+      "low": 757.3,
+      "high": 993.2
+     }
+    }
+   },
+   {
+    "percent": 87,
+    "likely": {
+     "share": 0.38003,
+     "reached": 30763,
+     "visits": {
+      "value": 7023.4,
+      "low": 6570.9,
+      "high": 7475.8
+     },
+     "purchases": {
+      "value": 916.4,
+      "low": 794.1,
+      "high": 1038.8
+     }
+    },
+    "corrected": {
+     "share": 0.32203,
+     "reached": 30763,
+     "visits": {
+      "value": 6895.0,
+      "low": 6473.2,
+      "high": 7316.9
+     },
+     "purchases": {
+      "value": 880.3,
+      "low": 762.1,
+      "high": 998.4
+     }
+    }
+   },
+   {
+    "percent": 88,
+    "likely": {
+     "share": 0.40246,
+     "reached": 31116,
+     "visits": {
+      "value": 7031.4,
+      "low": 6578.1,
+      "high": 7484.8
+     },
+     "purchases": {
+      "value": 914.5,
+      "low": 791.9,
+      "high": 1037.1
+     }
+    },
+    "corrected": {
+     "share": 0.33224,
+     "reached": 31116,
+     "visits": {
+      "value": 6897.9,
+      "low": 6474.8,
+      "high": 7321.0
+     },
+     "purchases": {
+      "value": 880.0,
+      "low": 761.7,
+      "high": 998.3
+     }
+    }
+   },
+   {
+    "percent": 89,
+    "likely": {
+     "share": 0.42737,
+     "reached": 31470,
+     "visits": {
+      "value": 7026.3,
+      "low": 6571.9,
+      "high": 7480.7
+     },
+     "purchases": {
+      "value": 913.8,
+      "low": 791.0,
+      "high": 1036.7
+     }
+    },
+    "corrected": {
+     "share": 0.34203,
+     "reached": 31470,
+     "visits": {
+      "value": 6902.4,
+      "low": 6478.5,
+      "high": 7326.4
+     },
+     "purchases": {
+      "value": 883.0,
+      "low": 764.6,
+      "high": 1001.3
+     }
+    }
+   },
+   {
+    "percent": 90,
+    "likely": {
+     "share": 0.46002,
+     "reached": 31824,
+     "visits": {
+      "value": 7031.4,
+      "low": 6575.9,
+      "high": 7487.0
+     },
+     "purchases": {
+      "value": 912.6,
+      "low": 789.5,
+      "high": 1035.6
+     }
+    },
+    "corrected": {
+     "share": 0.36482,
+     "reached": 31823,
+     "visits": {
+      "value": 6928.9,
+      "low": 6503.1,
+      "high": 7354.7
+     },
+     "purchases": {
+      "value": 879.4,
+      "low": 760.6,
+      "high": 998.1
+     }
+    }
+   },
+   {
+    "percent": 91,
+    "likely": {
+     "share": 0.48915,
+     "reached": 32177,
+     "visits": {
+      "value": 7067.5,
+      "low": 6611.4,
+      "high": 7523.7
+     },
+     "purchases": {
+      "value": 917.3,
+      "low": 794.2,
+      "high": 1040.4
+     }
+    },
+    "corrected": {
+     "share": 0.40262,
+     "reached": 32177,
+     "visits": {
+      "value": 6946.7,
+      "low": 6518.1,
+      "high": 7375.3
+     },
+     "purchases": {
+      "value": 886.7,
+      "low": 767.8,
+      "high": 1005.6
+     }
+    }
+   },
+   {
+    "percent": 92,
+    "likely": {
+     "share": 0.51194,
+     "reached": 32531,
+     "visits": {
+      "value": 7073.5,
+      "low": 6616.8,
+      "high": 7530.2
+     },
+     "purchases": {
+      "value": 921.1,
+      "low": 798.0,
+      "high": 1044.3
+     }
+    },
+    "corrected": {
+     "share": 0.41008,
+     "reached": 32531,
+     "visits": {
+      "value": 6946.7,
+      "low": 6517.8,
+      "high": 7375.5
+     },
+     "purchases": {
+      "value": 888.6,
+      "low": 769.6,
+      "high": 1007.5
+     }
+    }
+   },
+   {
+    "percent": 93,
+    "likely": {
+     "share": 0.52773,
+     "reached": 32884,
+     "visits": {
+      "value": 7098.3,
+      "low": 6641.5,
+      "high": 7555.2
+     },
+     "purchases": {
+      "value": 923.1,
+      "low": 800.0,
+      "high": 1046.3
+     }
+    },
+    "corrected": {
+     "share": 0.42012,
+     "reached": 32884,
+     "visits": {
+      "value": 6942.9,
+      "low": 6513.7,
+      "high": 7372.2
+     },
+     "purchases": {
+      "value": 890.0,
+      "low": 771.1,
+      "high": 1009.0
+     }
+    }
+   },
+   {
+    "percent": 94,
+    "likely": {
+     "share": 0.54158,
+     "reached": 33238,
+     "visits": {
+      "value": 7109.3,
+      "low": 6652.2,
+      "high": 7566.4
+     },
+     "purchases": {
+      "value": 922.2,
+      "low": 799.0,
+      "high": 1045.5
+     }
+    },
+    "corrected": {
+     "share": 0.43013,
+     "reached": 33238,
+     "visits": {
+      "value": 6959.2,
+      "low": 6529.9,
+      "high": 7388.6
+     },
+     "purchases": {
+      "value": 890.9,
+      "low": 771.9,
+      "high": 1009.9
+     }
+    }
+   },
+   {
+    "percent": 95,
+    "likely": {
+     "share": 0.56075,
+     "reached": 33592,
+     "visits": {
+      "value": 7133.0,
+      "low": 6675.7,
+      "high": 7590.3
+     },
+     "purchases": {
+      "value": 924.5,
+      "low": 801.2,
+      "high": 1047.8
+     }
+    },
+    "corrected": {
+     "share": 0.47179,
+     "reached": 33591,
+     "visits": {
+      "value": 7027.8,
+      "low": 6596.8,
+      "high": 7458.7
+     },
+     "purchases": {
+      "value": 890.9,
+      "low": 771.5,
+      "high": 1010.2
+     }
+    }
+   },
+   {
+    "percent": 96,
+    "likely": {
+     "share": 0.5797,
+     "reached": 33945,
+     "visits": {
+      "value": 7142.9,
+      "low": 6685.5,
+      "high": 7600.4
+     },
+     "purchases": {
+      "value": 923.3,
+      "low": 799.9,
+      "high": 1046.7
+     }
+    },
+    "corrected": {
+     "share": 0.57229,
+     "reached": 33945,
+     "visits": {
+      "value": 7095.2,
+      "low": 6660.5,
+      "high": 7529.9
+     },
+     "purchases": {
+      "value": 904.4,
+      "low": 784.7,
+      "high": 1024.2
+     }
+    }
+   },
+   {
+    "percent": 97,
+    "likely": {
+     "share": 0.60308,
+     "reached": 34299,
+     "visits": {
+      "value": 7151.5,
+      "low": 6693.9,
+      "high": 7609.2
+     },
+     "purchases": {
+      "value": 924.3,
+      "low": 800.8,
+      "high": 1047.7
+     }
+    },
+    "corrected": {
+     "share": 0.70531,
+     "reached": 34299,
+     "visits": {
+      "value": 7146.2,
+      "low": 6710.8,
+      "high": 7581.6
+     },
+     "purchases": {
+      "value": 906.0,
+      "low": 786.0,
+      "high": 1026.0
+     }
+    }
+   },
+   {
+    "percent": 98,
+    "likely": {
+     "share": 0.63223,
+     "reached": 34652,
+     "visits": {
+      "value": 7164.5,
+      "low": 6706.6,
+      "high": 7622.3
+     },
+     "purchases": {
+      "value": 922.8,
+      "low": 799.2,
+      "high": 1046.3
+     }
+    },
+    "corrected": {
+     "share": 0.84028,
+     "reached": 34652,
+     "visits": {
+      "value": 7189.2,
+      "low": 6753.1,
+      "high": 7625.2
+     },
+     "purchases": {
+      "value": 905.6,
+      "low": 785.3,
+      "high": 1025.9
+     }
+    }
+   },
+   {
+    "percent": 99,
+    "likely": {
+     "share": 0.71437,
+     "reached": 35006,
+     "visits": {
+      "value": 7192.8,
+      "low": 6734.5,
+      "high": 7651.1
+     },
+     "purchases": {
+      "value": 921.7,
+      "low": 798.1,
+      "high": 1045.4
+     }
+    },
+    "corrected": {
+     "share": 0.97212,
+     "reached": 35006,
+     "visits": {
+      "value": 7210.5,
+      "low": 6773.7,
+      "high": 7647.3
+     },
+     "purchases": {
+      "value": 905.9,
+      "low": 785.4,
+      "high": 1026.5
+     }
+    }
+   },
+   {
+    "percent": 100,
+    "likely": {
+     "share": 0.99991,
+     "reached": 35359,
+     "visits": {
+      "value": 7238.0,
+      "low": 6778.7,
+      "high": 7697.3
+     },
+     "purchases": {
+      "value": 927.8,
+      "low": 803.7,
+      "high": 1051.9
+     }
+    },
+    "corrected": {
+     "share": 1.0,
+     "reached": 35359,
+     "visits": {
+      "value": 7238.0,
+      "low": 6778.7,
+      "high": 7697.3
+     },
+     "purchases": {
+      "value": 927.8,
+      "low": 803.7,
+      "high": 1051.9
+     }
+    }
+   }
+  ]
+ }
+}

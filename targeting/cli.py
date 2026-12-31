@@ -60,6 +60,7 @@ def run(path: Path, out: Path) -> dict:
     chance = scorer.chance_of_ad(test.x)
     strict = Adjusted(test, chance, scorer.visit_rates(test.x), scorer.purchase_rates(test.x))
     pair = {name: places[name] for name in ("likely", winner)}
+    buyers = {n: ev.positions(s) for n, s in scorer.buyer_scores(test.x).items()}
     say("measuring")
     result = {
         "measured_on": date.today().isoformat(),
@@ -77,7 +78,11 @@ def run(path: Path, out: Path) -> dict:
         "customers": {f"{s:.0%}": strict.compare(places, dict.fromkeys(places, s)) for s in BUDGETS},
         "reach": {f"{s:.0%}": strict.compare(places, strict.shares_for_reach(places, s)) for s in BUDGETS},
         "groups": {name: strict.groups(place) for name, place in pair.items()},
-        "curves": strict.curves(pair),
+        "buyers": {
+            f"{s:.0%}": strict.compare(buyers, strict.shares_for_reach(buyers, s), base="likely_buyers")
+            for s in BUDGETS
+        },
+        "curves": strict.curves(pair | buyers),
     }
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(result, indent=1) + "\n")
