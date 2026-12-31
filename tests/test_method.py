@@ -109,6 +109,9 @@ def test_curves_agree_with_the_single_budget_comparison(scored):
     pair = {n: places[n] for n in ("likely", "corrected")}
     point = measure.curves(pair)["customers"][19]
     single = measure.compare(pair, dict.fromkeys(pair, 0.2))
+    for row in measure.curves(pair)["reach"]:
+        gap = row["corrected"]["visits"]["value"] - row["likely"]["visits"]["value"]
+        assert row["corrected_over_likely"]["value"] == pytest.approx(gap, abs=0.2)
     assert point["corrected_over_likely"]["low"] == pytest.approx(
         single["corrected"]["more_visits"]["low"], abs=1
     )

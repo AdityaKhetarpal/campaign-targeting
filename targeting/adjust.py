@@ -54,7 +54,7 @@ class Adjusted:
         for name, place in places.items():
             order = np.argsort(place)
             used = np.cumsum(self.reached[order])
-            out[name] = float(place[order[np.searchsorted(used, part * used[-1])]])
+            out[name] = float(place[order[min(len(order) - 1, np.searchsorted(used, part * used[-1]) + 1)]])
         return out
 
     def compare(self, places: dict, shares: dict, base: str = "likely") -> dict:
@@ -85,12 +85,13 @@ class Adjusted:
         n = len(self.reached)
         for percent in range(1, 101):
             for budget, rows in out.items():
-                point = {"percent": percent}
+                point, last = {"percent": percent}, {}
                 for name in places:
                     if budget == "customers":
                         k = round(n * percent / 100)
                     else:
                         k = min(n, int(np.searchsorted(reach[name], percent / 100 * reach[name][-1])) + 1)
+                    last[name] = places[name][orders[name][k - 1]]
                     point[name] = {
                         "share": round(k / n, 5),
                         "reached": round(float(reach[name][k - 1]) / n * PER),
@@ -102,8 +103,7 @@ class Adjusted:
                 for name, base, kind in PAIRS:
                     if name in places and base in places:
                         gap = self.effects[kind] * (
-                            (places[name] < point[name]["share"]) * 1.0
-                            - (places[base] < point[base]["share"])
+                            (places[name] <= last[name]) * 1.0 - (places[base] <= last[base])
                         )
                         point[f"{name}_over_{base}"] = total(gap)
                 rows.append(point)
