@@ -1,0 +1,25 @@
+name: Measure on the real data
+
+# Downloads the Criteo data, trains every model and keeps only the summary numbers.
+# The data and the trained models are thrown away with the machine.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -q -e .
+      - run: targeting run --out results/results.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: results
+          path: results/results.json
