@@ -13,6 +13,7 @@ Two problems with simply subtracting visit rates showed up in the real data:
 import numpy as np
 
 PER = 1_000_000
+PAIRS = [("corrected", "likely", "visits"), ("uplift_buyers", "likely_buyers", "purchases")]
 
 
 def outcomes(t, y, on, off, chance) -> tuple[np.ndarray, np.ndarray]:
@@ -98,6 +99,13 @@ class Adjusted:
                         mean = float(first[k - 1]) / n
                         spread = (float(second[k - 1]) / n - mean**2) ** 0.5 / n**0.5
                         point[name][kind] = interval(mean * PER, spread * PER)
+                for name, base, kind in PAIRS:
+                    if name in places and base in places:
+                        gap = self.effects[kind] * (
+                            (places[name] < point[name]["share"]) * 1.0
+                            - (places[base] < point[base]["share"])
+                        )
+                        point[f"{name}_over_{base}"] = total(gap)
                 rows.append(point)
         return out
 

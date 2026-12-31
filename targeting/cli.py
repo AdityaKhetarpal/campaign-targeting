@@ -59,7 +59,7 @@ def run(path: Path, out: Path) -> dict:
     places = {n: ev.positions(s) for n, s in scorer.scores(test.x).items()}
     chance = scorer.chance_of_ad(test.x)
     strict = Adjusted(test, chance, scorer.visit_rates(test.x), scorer.purchase_rates(test.x))
-    pair = {name: places[name] for name in ("likely", winner)}
+    pair = {name: places[name] for name in dict.fromkeys(("likely", winner, "corrected"))}
     buyers = {n: ev.positions(s) for n, s in scorer.buyer_scores(test.x).items()}
     say("measuring")
     result = {
