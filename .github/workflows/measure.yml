@@ -19,6 +19,8 @@ jobs:
           python-version: "3.12"
       - run: pip install -q -e .
       - run: targeting run --out results/results.json
+      - name: Print the summary, so it can be read in this log
+        run: python -c "import json; print('RESULTS ' + json.dumps(json.load(open('results/results.json')), separators=(',', ':')))"
       - uses: actions/upload-artifact@v4
         with:
           name: results
