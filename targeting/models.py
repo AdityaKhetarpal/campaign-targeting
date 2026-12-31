@@ -66,6 +66,9 @@ class Scorer:
         self.ad_off = fit(x[off], y[off], "binary")
         say("corrected model")
         self.corrected = fit(x, self._targets(x, t, y), "regression", min_data_in_leaf=5000)
+        say("purchases, used only to measure")
+        self.buy_on = fit(x[on], data.conversion[on], "binary")
+        self.buy_off = fit(x[off], data.conversion[off], "binary")
         say("who was given the ad")
         self.assigned = fit(x, t, "binary", min_data_in_leaf=5000)
         return self
@@ -92,11 +95,15 @@ class Scorer:
             "corrected": self.corrected.predict(x),
         }
 
-    def second_opinion(self, data: Data) -> np.ndarray:
-        """Effect scores that also allow for small differences between the two groups."""
-        chance = np.clip(self.assigned.predict(data.x), 0.5, 0.98)
-        on, off = self.ad_on.predict(data.x), self.ad_off.predict(data.x)
-        return effect_scores(data.treatment, data.visit, on, off, chance)
+    def chance_of_ad(self, x: np.ndarray) -> np.ndarray:
+        """How likely a customer with these features was to be in the group that could see ads."""
+        return np.clip(self.assigned.predict(x), 0.5, 0.98)
+
+    def visit_rates(self, x: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+        return self.ad_on.predict(x), self.ad_off.predict(x)
+
+    def purchase_rates(self, x: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
+        return self.buy_on.predict(x), self.buy_off.predict(x)
 
 
 def effect_scores(t, y, on, off, chance) -> np.ndarray:

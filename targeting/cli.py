@@ -10,7 +10,8 @@ from pathlib import Path
 import numpy as np
 
 from . import evaluate as ev
-from .data import PARTS, download, fingerprint, read, split
+from .adjust import Adjusted, largest_gap
+from .data import download, fingerprint, read, split
 from .models import LABELS, UPLIFT, Scorer
 from .synth import customers, write
 
@@ -56,28 +57,28 @@ def run(path: Path, out: Path) -> dict:
     test = data.take(parts["test"])
     del data
     places = {n: ev.positions(s) for n, s in scorer.scores(test.x).items()}
-    effects = scorer.second_opinion(test)
+    chance = scorer.chance_of_ad(test.x)
+    strict = Adjusted(test, chance, scorer.visit_rates(test.x), scorer.purchase_rates(test.x))
+    pair = {name: places[name] for name in ("likely", winner)}
+    say("measuring")
     result = {
         "measured_on": date.today().isoformat(),
         "machine_cpus": os.cpu_count(),
         "data": summary,
         "labels": LABELS,
-        "tenths": PARTS,
         "winner": winner,
         "choose_average": averages,
-        "balance": ev.balance(test, scorer.assigned.predict(test.x)),
-        "budgets": {f"{s:.0%}": ev.at_budget(test, places, s, times=2000) for s in BUDGETS},
-        "same_ads": {
-            f"{part:.0%}": ev.at_budget(test, places, ev.shares_for_ads(test, places, part), times=2000)
-            for part in BUDGETS
+        "balance": {
+            "auc": round(ev.auc(test.treatment, chance), 4),
+            "gap_before": largest_gap(test),
+            "gap_after": largest_gap(test, chance),
         },
-        "second_opinion": {
-            f"{s:.0%}": {n: ev.second_opinion(p, effects, s) for n, p in places.items()} for s in BUDGETS
-        },
-        "groups": {n: ev.groups(test, places[n]) for n in ("likely", winner)},
+        "simple": {f"{s:.0%}": ev.at_budget(test, places, s, times=2000) for s in BUDGETS},
+        "customers": {f"{s:.0%}": strict.compare(places, dict.fromkeys(places, s)) for s in BUDGETS},
+        "reach": {f"{s:.0%}": strict.compare(places, strict.shares_for_reach(places, s)) for s in BUDGETS},
+        "groups": {name: strict.groups(place) for name, place in pair.items()},
+        "curves": strict.curves(pair),
     }
-    say("measuring every budget from 1% to 100%")
-    result["curve"] = ev.curve(test, places)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(result, indent=1) + "\n")
     say(f"wrote {out}")
