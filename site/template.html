@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campaign Targeting: show the ad to people it will change</title>
+<meta name="description" content="A model that finds customers who visit because of an ad, not those who would have come anyway. Tested on [[MILLIONS]] million real customers.">
+<meta property="og:title" content="Campaign Targeting: show the ad to people it will change">
+<meta property="og:description" content="A model that finds customers who visit because of an ad, tested on [[MILLIONS]] million real customers.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>[[style.css]]</style>
+</head>
+<body>
+<a class="skip" href="#try">Skip to the budget tool</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="/">[[LOGO]]Campaign Targeting</a>
+<nav aria-label="Main"><a href="#results">Results</a><a href="#method">Method</a><a href="[[REPO]]">GitHub</a></nav>
+</div></header>
+<main>
+<section class="start"><div class="wrap">
+<h1>Show the ad to people it will change</h1>
+<p class="lede">Some customers visit because they saw your ad. Others were coming anyway. I trained a model on [[MILLIONS]] million real customers to tell them apart. With a small ad budget it brought [[PCT10]]% more extra visits than the usual way of choosing. With a large one, it did not help.</p>
+</div></section>
+
+<section class="wash" id="try"><div class="wrap">
+<h2>Try a budget</h2>
+<p class="sub">Imagine a list of 10 lakh (one million) customers. The ad can reach at most [[FULL]] of them, because most people on it never get shown the ad. An extra visit is one that would not have happened without the ad.</p>
+<div class="desk">
+<div class="asks">
+<div><label for="budget">How many people can your budget reach?</label>
+<input type="range" id="budget" min="1" max="100" value="10">
+<p class="budget"><b id="reach"></b> people reached</p></div>
+<fieldset><legend>What do you want more of?</legend>
+<div class="switch"><label><input type="radio" name="goal" value="visits" checked>Visits</label><label><input type="radio" name="goal" value="purchases">Purchases</label></div></fieldset>
+</div>
+<div class="rows" id="rows">
+<div class="row"><span class="name"></span><span class="plot"><span class="bar"></span><span class="num"></span></span></div>
+<div class="row"><span class="name"></span><span class="plot"><span class="bar"></span><span class="num"></span></span></div>
+<div class="row"><span class="name"></span><span class="plot"><span class="bar"></span><span class="num"></span></span></div>
+</div>
+<p class="verdict" role="status"><span id="say"></span><small id="range"></small></p>
+</div></div></section>
+
+<section><div class="wrap">
+<h2>Why “likely to visit” is the wrong question</h2>
+<p class="sub">Most targeting picks the people most likely to visit. That fills the budget with people who need no convincing.</p>
+<div class="people">
+<div><h3>Changed by the ad</h3><p>They visit if they see it, and don’t if they don’t.</p><p class="pay">Worth every rupee. The model looks for them.</p></div>
+<div><h3>Coming anyway</h3><p>They visit with or without the ad.</p><p class="pay">They look like great targets, but the ad adds nothing.</p></div>
+<div><h3>Not interested</h3><p>They don’t visit either way.</p><p class="pay">Any model can learn to skip them.</p></div>
+</div>
+</div></section>
+
+<section class="wash" id="results"><div class="wrap">
+<h2>Good for visits on a small budget, not for purchases</h2>
+<p class="sub">Each line shows what a way of choosing brings as the budget grows, for every 10 lakh customers.</p>
+<ul class="key"><li><i class="uplift"></i>Changed by the ad first</li><li><i class="likely"></i>Most likely first</li><li><i class="other"></i>At random</li></ul>
+<div class="charts">
+<figure><h3>Extra visits</h3><div class="chart" data-kind="visits" data-label="Line chart of extra visits by people reached."></div>
+<figcaption>The new model leads clearly until the budget reaches about [[CLEAR]] people. After that the two are close, and from about [[BEHIND]] people the usual way is slightly ahead.</figcaption></figure>
+<figure><h3>Extra purchases</h3><div class="chart" data-kind="purchases" data-label="Line chart of extra purchases by people reached."></div>
+<figcaption>Here I trained both models on purchases. Picking likely buyers did as well or better at every budget. Only [[BUYRATE]]% of customers buy, which leaves the new model little to learn from.</figcaption></figure>
+</div>
+<details><summary>See the numbers in a table</summary>
+[[TABLE]]
+</details>
+</div></section>
+
+<section><div class="wrap">
+<h2>Who the ad changes, and who was coming anyway</h2>
+<p class="sub">I lined up [[TEST]] million customers the model had never seen, from “most changed by the ad” to “least”, and cut the line into ten equal groups.</p>
+[[TENTHS]]
+<p class="sub" style="margin-top:22px">The last group is the interesting one. About [[ANYWAY]] in 100 of them visit, one of the higher rates in the table, but the ad made no measurable difference to them. The model put these regular visitors at the very back of the queue.</p>
+</div></section>
+
+<section class="wash" id="method"><div class="wrap prose">
+<h2>How it was tested</h2>
+<ul>
+<li><b>The data.</b> [[ROWS]] customers from real ad tests, <a href="https://huggingface.co/datasets/criteo/criteo-uplift">published by Criteo</a>. By design, 85% could be shown ads and 15% could not. Comparing the two groups shows what the ads changed.</li>
+<li><b>The model.</b> I tried three ways to predict an ad’s effect and kept the best one on customers set aside for that choice. It learns the visit rate with and without ads, corrects both guesses with what really happened, then learns the difference.</li>
+<li><b>The final test.</b> Three tenths of the customers were kept apart for the results on this page. Customers with identical details always stayed on the same side, so no model was tested on a copy of someone it had learned from.</li>
+<li><b>The same budget.</b> Both ways of choosing are compared after reaching the same number of people. That matters: at equal list sizes, the new model’s picks saw about [[MOREADS]]% more ads, which would have been an unfair advantage.</li>
+<li><b>The ranges.</b> Every result has a 95% range. When the range includes zero, this page says there is no clear winner.</li>
+</ul>
+<h2>What went wrong, and what I changed</h2>
+<ul>
+<li><b>The two groups were not quite alike.</b> The difference was tiny, but simply subtracting their visit rates overstated the whole campaign’s effect by [[OVERSTATED]]%. I noticed this in the first results and switched to a method that allows for it. All numbers here use that method.</li>
+<li><b>More visits did not mean more purchases.</b> The model trained on visits brought [[FEWERBUYS]]% fewer extra purchases than picking likely visitors, with [[SMALL]] people reached. I then trained one on purchases, and it still did not beat picking likely buyers.</li>
+</ul>
+<h2>What these numbers do not say</h2>
+<ul>
+<li>This is one company’s ad data with its details hidden, so I can’t say what kind of person the ad changes. Another business could see a different gap.</li>
+<li>Criteo removed customers unevenly to hide its real results. Compare the methods with each other, and don’t read the totals as real campaign results.</li>
+<li>The models were tested on past data, not in a live campaign.</li>
+</ul>
+<p><a class="btn" href="[[REPO]]">See the code on GitHub</a></p>
+</div></section>
+</main>
+<footer><div class="wrap"><p>Built by <a href="https://adityakhetarpal.vercel.app/">Aditya Khetarpal</a>.</p>
+<p>Data: Criteo Uplift Prediction Dataset (Diemert, Betlei, Renaudin and Amini, 2018), <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. This is a non-commercial project. Only summary numbers appear here, not the data.</p></div></footer>
+<script>const DATA = [[DATA]];
+[[app.js]]</script>
+</body>
+</html>
